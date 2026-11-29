@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-28T04:33:34.788Z",
-  "generatedAtLocal": "2026/11/28 12:33",
+  "generatedAt": "2026-11-29T03:31:23.242Z",
+  "generatedAtLocal": "2026/11/29 11:31",
   "timeZone": "Asia/Shanghai",
   "headline": {
-    "title": "Retail Sales YoY 相比上期变化 0.25 %到6.82% 后，增长正在降温但尚未失速，通胀黏性还没有真正退去，信用环境仍偏宽松",
+    "title": "10Y Real Yield 相比上期变化 0.06 %到2.79% 后，增长正在降温但尚未失速，通胀黏性还没有真正退去，信用环境仍偏宽松",
     "summary": "增长韧性与通胀黏性并存，higher for longer 风险抬头。 当前更值得盯住的是 24 小时内的新数据与官方表态是否在强化这条主线。"
   },
   "strategy": {
@@ -20,7 +20,7 @@
     },
     "allocationAdvice": {
       "title": "资产与行业分配建议",
-      "summary": "Retail Sales YoY 相比上期变化 0.25 %到6.82% 与 欧洲央行管理委员会利率以外的政策决定 共同作用下，当前更适合沿着 Reflation 的主线来配置。",
+      "summary": "10Y Real Yield 相比上期变化 0.06 %到2.79% 与 Boris Vujčić: Interview with Kurier 共同作用下，当前更适合沿着 Reflation 的主线来配置。",
       "bullets": [
         "债券：久期保持偏短或中性，优先现金、短债、TIPS，谨慎追长端。",
         "权益：偏向 financials、energy、industrials、materials 和具备定价权的 quality cyclicals。",
@@ -35,12 +35,32 @@
       "title": "美国 24h",
       "dataUpdates": [
         {
+          "id": "metric-a8a743670e4b",
+          "source": "Dashboard refresh",
+          "title": "10Y Real Yield 相比上期变化 0.06 %到2.79%",
+          "summary": "10Y Real Yield 相比上期变化 0.06 %到2.79%",
+          "publishedAt": "2026-11-29T03:30:51.949Z",
+          "publishedAtLocal": "2026/11/29 11:30",
+          "importance": "high",
+          "url": null
+        },
+        {
+          "id": "metric-cfbe287869d9",
+          "source": "Dashboard refresh",
+          "title": "10Y Breakeven 相比上期变化 0.03 %到2.15%",
+          "summary": "10Y Breakeven 相比上期变化 0.03 %到2.15%",
+          "publishedAt": "2026-11-29T03:30:51.949Z",
+          "publishedAtLocal": "2026/11/29 11:30",
+          "importance": "medium",
+          "url": null
+        },
+        {
           "id": "metric-cf4c06d3eea1",
           "source": "Dashboard refresh",
           "title": "Retail Sales YoY 相比上期变化 0.25 %到6.82%",
           "summary": "Retail Sales YoY 相比上期变化 0.25 %到6.82%",
-          "publishedAt": "2026-11-28T04:33:10.010Z",
-          "publishedAtLocal": "2026/11/28 12:33",
+          "publishedAt": "2026-11-29T03:30:51.948Z",
+          "publishedAtLocal": "2026/11/29 11:30",
           "importance": "high",
           "url": null
         },
@@ -49,28 +69,8 @@
           "source": "Dashboard refresh",
           "title": "Nonfarm Payrolls MoM 相比上期变化 105 K jobs到165K jobs",
           "summary": "Nonfarm Payrolls MoM 相比上期变化 105 K jobs到165K jobs",
-          "publishedAt": "2026-11-28T04:33:10.010Z",
-          "publishedAtLocal": "2026/11/28 12:33",
-          "importance": "high",
-          "url": null
-        },
-        {
-          "id": "metric-a1e895364c27",
-          "source": "Dashboard refresh",
-          "title": "Unemployment Rate 相比上期变化 0.1 %到4.1%",
-          "summary": "Unemployment Rate 相比上期变化 0.1 %到4.1%",
-          "publishedAt": "2026-11-28T04:33:10.010Z",
-          "publishedAtLocal": "2026/11/28 12:33",
-          "importance": "high",
-          "url": null
-        },
-        {
-          "id": "metric-a610d77da058",
-          "source": "Dashboard refresh",
-          "title": "Initial Jobless Claims 相比上期变化 13 K到189K",
-          "summary": "Initial Jobless Claims 相比上期变化 13 K到189K",
-          "publishedAt": "2026-11-28T04:33:10.010Z",
-          "publishedAtLocal": "2026/11/28 12:33",
+          "publishedAt": "2026-11-29T03:30:51.948Z",
+          "publishedAtLocal": "2026/11/29 11:30",
           "importance": "high",
           "url": null
         }
@@ -86,11 +86,7 @@
           "publishedAtLocal": "2026/11/26 04:00",
           "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
           "category": "news",
-          "importance": "medium",
-          "displayTitle": "多机构公布《诚实借贷法》与消费者租赁规则适用的美元门槛",
-          "displaySummary": "监管机构更新消费信贷及租赁交易适用的美元门槛，属例行的合规阈值调整，对宏观利率和增长直接影响有限，但反映消费信贷监管环境。",
-          "originalLanguage": "en",
-          "translationSource": "deepseek"
+          "importance": "medium"
         },
         {
           "id": "Federal Reserve-1-2026-11-25T20:00:00.000Z",
@@ -102,27 +98,7 @@
           "publishedAtLocal": "2026/11/26 04:00",
           "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
           "category": "news",
-          "importance": "medium",
-          "displayTitle": "多机构公布高价抵押贷款小额贷款豁免评估要求的美元门槛",
-          "displaySummary": "高价抵押贷款小额豁免评估金额门槛公布，属常规更新，对抵押贷款市场及宏观影响有限。",
-          "originalLanguage": "en",
-          "translationSource": "deepseek"
-        },
-        {
-          "id": "Federal Reserve-2-2026-11-24T19:00:00.000Z",
-          "source": "Federal Reserve",
-          "region": "us",
-          "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-          "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-          "publishedAt": "2026-11-24T19:00:00.000Z",
-          "publishedAtLocal": "2026/11/25 03:00",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-          "category": "news",
-          "importance": "high",
-          "displayTitle": "美联储贴现率会议纪要（10月19日及28日）",
-          "displaySummary": "贴现率会议纪要揭示美联储对最后贷款工具及流动性管理的内部讨论，关注其与联邦基金利率目标区间的关联，对市场利率预期有参考意义。",
-          "originalLanguage": "en",
-          "translationSource": "deepseek"
+          "importance": "medium"
         }
       ]
     },
@@ -134,7 +110,7 @@
           "source": "Monitor",
           "title": "最近 24 小时没有新的数据卡片",
           "summary": "下一次刷新后会自动补入。",
-          "publishedAt": "2026-11-28T04:33:10.012Z",
+          "publishedAt": "2026-11-29T03:30:51.950Z",
           "publishedAtLocal": "",
           "importance": "low",
           "url": null
@@ -142,7 +118,19 @@
       ],
       "news": [
         {
-          "id": "ECB-0-2026-11-27T14:00:00.000Z",
+          "id": "ECB-0-2026-11-28T08:00:00.000Z",
+          "source": "ECB",
+          "region": "global",
+          "title": "Boris Vujčić: Interview with Kurier",
+          "summary": "",
+          "publishedAt": "2026-11-28T08:00:00.000Z",
+          "publishedAtLocal": "2026/11/28 16:00",
+          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
+          "category": "news",
+          "importance": "medium"
+        },
+        {
+          "id": "ECB-1-2026-11-27T14:00:00.000Z",
           "source": "ECB",
           "region": "global",
           "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
@@ -151,14 +139,10 @@
           "publishedAtLocal": "2026/11/27 22:00",
           "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
           "category": "news",
-          "importance": "high",
-          "displayTitle": "欧洲央行管理委员会利率以外的政策决定",
-          "displaySummary": "欧洲央行发布除利率外的政策决策，可能涉及资产购买、流动性操作或宏观审慎政策，对欧元区货币环境与风险情绪有边际影响。",
-          "originalLanguage": "en",
-          "translationSource": "deepseek"
+          "importance": "high"
         },
         {
-          "id": "ECB-1-2026-11-27T09:00:00.000Z",
+          "id": "ECB-2-2026-11-27T09:00:00.000Z",
           "source": "ECB",
           "region": "global",
           "title": "ECB Consumer Expectations Survey results – October 2026",
@@ -167,11 +151,7 @@
           "publishedAtLocal": "2026/11/27 17:00",
           "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
           "category": "news",
-          "importance": "medium",
-          "displayTitle": "欧洲央行10月消费者预期调查结果",
-          "displaySummary": "调查显示欧元区消费者对通胀和经济的预期变化，为央行评估通胀锚定和市场利率路径提供依据。",
-          "originalLanguage": "en",
-          "translationSource": "deepseek"
+          "importance": "medium"
         },
         {
           "id": "BOJ-0-2026-11-27T07:00:00.000Z",
@@ -183,27 +163,7 @@
           "publishedAtLocal": "2026/11/27 15:00",
           "url": "http://www.boj.or.jp/about/press/kaiken_2026/kk261127a.pdf",
           "category": "news",
-          "importance": "medium",
-          "displayTitle": "日本央行审议委员田村记者会（11月26日）",
-          "displaySummary": "日本央行审议委员田村发表讲话，其观点可能影响市场对日本央行政策正常化节奏的预期，需关注其对通胀和工资的评论。",
-          "originalLanguage": "ja",
-          "translationSource": "deepseek"
-        },
-        {
-          "id": "BOK-0-2026-11-27T03:00:00.000Z",
-          "source": "BOK",
-          "region": "global",
-          "title": "2026년 3/4분기중 거주자의 카드 해외 사용실적",
-          "summary": "자세한 내용은 첨부파일을 확인하시기 바랍니다.",
-          "publishedAt": "2026-11-27T03:00:00.000Z",
-          "publishedAtLocal": "2026/11/27 11:00",
-          "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067139&menuNo=200690",
-          "category": "news",
-          "importance": "medium",
-          "displayTitle": "韩国央行：2026年第三季度居民信用卡海外使用情况",
-          "displaySummary": "数据反映韩国家庭海外消费需求，与韩元汇率、经常账户及内需景气相关，但影响较为有限。",
-          "originalLanguage": "ko",
-          "translationSource": "deepseek"
+          "importance": "medium"
         }
       ]
     }
@@ -214,53 +174,53 @@
     "status": "ready",
     "model": "deepseek-v4-pro",
     "reasoningEffort": "max",
-    "generatedAt": "2026-11-28T04:33:34.787Z",
-    "generatedAtLocal": "2026/11/28 12:33",
-    "fingerprint": "57281f26bbe31a7d7c499c0d084dd8b8216699f4",
+    "generatedAt": "2026-11-29T03:31:23.240Z",
+    "generatedAtLocal": "2026/11/29 11:31",
+    "fingerprint": "9e607813af2ef16c4bc8ca450e50e16e843bda93",
     "sections": {
       "regimeJudgment": {
-        "headline": "再通胀主线强化，higher for longer 风险升温",
-        "summary": "最新零售销售与非农数据上修显示美国名义增长动能重新走强，劳动力市场仍紧但工资增速温和回落，核心服务通胀黏性突出。信用利差极低，风险偏好未被破坏，但长端利率与美元同步走升，实际利率维持限制性。当前 regime 仍属 Reflation，但增长与通胀的平衡正在向更高名义利率的持久性倾斜。",
+        "headline": "高位再通胀：增长韧性与通胀黏性共振",
+        "summary": "规则框架维持 Reflation，但近期数据进一步强化该主线：非农反弹至165K且零售销售同比升至6.82%，消费与就业韧性指向名义增长仍强；10Y实际利率升至2.79%并牵动长端名义利率走高，显示期限溢价和通胀风险溢价重新升温。当前更像“增长不差但通胀难下”的再通胀环境，而非滞胀或衰退，核心矛盾是对利率敏感的长久期资产承压。",
         "bullets": [
-          "零售销售同比升至 6.82%，非农月增从 105K 上修至 165K，增长动能回升。",
-          "核心服务不含住房同比升 0.22 个百分点至 3.62%，通胀黏性集中在服务业。",
-          "10Y 名义利率 4.94%、实际利率 2.79%，曲线微幅陡峭化，反映期限溢价上升。",
-          "信用利差 0.99%，信用环境宽松，尚未对再通胀形成约束。"
+          "非农从60K显著回升至165K，初请仅189K，劳动力市场降温并未失速，薪资同比仍3.12%。",
+          "零售销售同比6.82%超预期，居民消费对高利率的抵抗力强于预期，支撑企业盈利和信用。",
+          "10Y实际利率2.79%创阶段新高，实际融资条件收紧但信用利差仅0.99%，风险偏好尚未遭受信用冲击。",
+          "ECB Vujčić访谈及欧央行决策未释放额外宽松信号，全球央行维持谨慎，短端利率难快速回落。"
         ]
       },
       "assetAllocation": {
-        "headline": "保持短久期，增配通胀保护，权益偏向价值周期",
-        "summary": "再通胀环境下，长端利率上行压力大，久期风险高于信用风险。权益仍受增长和宽松信用支撑，但高估值和实际利率高企压缩估值扩张空间，应聚焦盈利韧性和定价权。美元偏强，非美资产相对承压，信用利差过窄，追涨性价比有限。",
+        "headline": "短久期防久期冲击，超配周期价值，美元偏强",
+        "summary": "在再通胀+实际利率上行环境下，利率端应继续维持短久期/现金增强，谨慎对待长端国债，TIPS优于名义债；权益保持中等偏高beta，但集中于盈利确定性强、定价权高的周期与价值板块；美元受利率与增长差支撑维持偏强；信用利差极窄，credit beta应控制在短久期高等级，不追低评级。",
         "bullets": [
-          "利率：久期偏短或中性，优先短债、TIPS，长端配置等待更好的风险补偿。",
-          "权益：整体维持中性偏高，但结构上偏向 value、cyclicals，减少长期成长股暴露。",
-          "美元：保持偏多美元敞口，非美货币和新兴市场需更高风险溢价。",
-          "信用：利差处于历史低位，绝对回报有限，建议低配高收益债，偏好投资级短端。",
-          "商品：受益于再通胀和美元强势，能源及相关实物资产具备对冲价值。"
+          "利率与久期：优先2年内短债、浮息及TIPS，10Y 4.94%、30Y 5.33%的绝对收益虽高，但做多久期风险补偿不足，等待实际利率见顶信号。",
+          "权益beta：名义增长强劲下权益仍有支撑，但估值对利率敏感，建议中性偏高、内部再平衡到价值与周期。",
+          "美元：Broad Dollar Index 123.6且实际利差走阔，美元偏强，非美货币暂不追空，但美元多头仍占优。",
+          "信用：OAS仅0.99%，信用利差保护不足，降低高收益与长久期信用风险，偏好投资级短端或浮动利率信贷。",
+          "跨资产：商品中能源、工业金属受益于再通胀；黄金受实际利率高位压制，仅作尾部对冲。"
         ]
       },
       "sectorAllocation": {
-        "headline": "顺周期与价值风格占优，防御成长需谨慎",
-        "summary": "再通胀与利率上行环境利好能源、金融、工业、材料等顺周期板块，消费因零售韧性可维持一定配置，但需筛选具备定价权品种。长期成长股面临实际利率高企的估值压力，公用事业和高分红替代的久期属性使其相对受损。",
+        "headline": "做多周期价值：金融、能源、工业、材料；减配长久期成长与类债板块",
+        "summary": "再通胀与利率上行组合利好银行净息差和能源定价权，工业因资本开支韧性与补库需求受益，材料受益于美元稳定与全球制造业企稳；与此同时，高久期成长股估值压缩风险最高，公用事业、高分红REITs等类债资产受实际利率上行拖累。",
         "bullets": [
-          "超配：能源、金融、工业、材料，受益于名义增长与利率上升。",
-          "标配：可选消费，零售数据强劲但高利率可能压制大额耐用品。",
-          "低配：公用事业、长期成长（高久期）、部分防御性高分红。",
-          "风格：value 相对 growth 占优，quality cyclicals 具备盈利韧性。",
-          "关注：住房相关板块受高利率拖累，地产链需谨慎。"
+          "超配金融：收益率曲线重新陡峭（2s10s 25bp），银行净息差改善，同时信用环境宽松下贷存比与坏账压力可控。",
+          "超配能源：原油中枢受地缘供给约束与再通胀预期支撑，现金回报率高，是通胀对冲工具。",
+          "超配工业：非住宅投资与制造业回流叙事延续，零售销售强劲暗示运输、物流与资本品需求韧性。",
+          "标配材料：全球制造业PMI企稳与美元高位震荡提供支撑，但需精选有涨价能力的化工与金属龙头。",
+          "低配成长/科技：10Y实际收益率高位下，远期现金流折现压力大，等待利率拐点或盈利加速再提升久期敞口。"
         ]
       },
       "keyRisks": [
-        "长端利率快速上行引发估值重估，尤其是成长股与长久期资产。",
-        "核心服务通胀黏性超预期，迫使美联储维持更长时间高利率，甚至重启加息风险。",
-        "信用利差大幅走阔，若企业盈利下滑或流动性收紧，高收益债与股市可能共振下跌。",
-        "美元持续走强加剧全球金融条件收紧，新兴市场和非美资产承压。"
+        "若10Y实际利率继续冲高，长端名义利率可能突破关键位，引发股票估值尤其是长期成长股快速压缩。",
+        "通胀黏性超预期导致美联储转鹰，短端利率重新定价，股债双杀风险上升。",
+        "劳动力市场若快速走弱（初请大幅反弹、非农转负），经济从再通胀滑向衰退，周期与信用资产首当其冲。",
+        "美元大幅升值引发全球金融条件收紧，新兴市场与大宗商品需求承压，信用利差从极低水平反弹。"
       ]
     },
     "error": null
   },
   "regimeState": {
-    "asOf": "2026-11-28T04:33:09.996Z",
+    "asOf": "2026-11-29T03:30:51.926Z",
     "regime": "Reflation",
     "confidence": 0.95,
     "summary": "增长韧性与通胀黏性并存，higher for longer 风险抬头。",
@@ -298,11 +258,11 @@
   "publishing": {
     "mode": "notion",
     "notionConfigured": true,
-    "lastPublishedAt": "2026-11-28T04:33:36.059Z",
-    "latestPageId": "4266df82-2641-81f8-b0b6-e0808460f9d8",
-    "latestPageUrl": "https://app.notion.com/p/US-Macro-Daily-2026-11-28-Reflation-4266df82264181f8b0b6e0808460f9d8",
-    "latestBriefPath": "/home/runner/work/wiki/wiki/server/logs/notion/2026-11-28-macro-daily.md",
-    "statusText": "Notion synced at 2026/11/28 12:33"
+    "lastPublishedAt": "2026-11-29T03:31:24.548Z",
+    "latestPageId": "4276df82-2641-8132-b124-c5c08f16982b",
+    "latestPageUrl": "https://app.notion.com/p/US-Macro-Daily-2026-11-29-Reflation-4276df8226418132b124c5c08f16982b",
+    "latestBriefPath": "/home/runner/work/wiki/wiki/server/logs/notion/2026-11-29-macro-daily.md",
+    "statusText": "Notion synced at 2026/11/29 11:31"
   },
   "warnings": [
     "HTTP 403 for https://www.bls.gov/schedule/news_release/cpi.htm?lv=true",
@@ -310,6 +270,7 @@
     "HTTP 403 for https://www.bls.gov/schedule/news_release/ppi.htm?lv=true",
     "Fed release calendar: Invalid time value",
     "HTTP 403 for https://www.imf.org/en/News",
+    "DeepSeek news digest: DeepSeek returned empty content",
     "JOLTS Openings is stale. Latest observation is 2026-09 (monthly)."
   ],
   "topSignals": [
@@ -21335,9 +21296,49 @@
   },
   "feed": [
     {
+      "alertId": "metric-a8a743670e4b",
+      "fingerprint": "metric-release:real10y:2026-11-27",
+      "createdAt": "2026-11-29T03:30:51.949Z",
+      "alertType": "data_release",
+      "severity": "high",
+      "title": "10Y Real Yield 更新",
+      "body": "10Y Real Yield 发布了新值 2.79 %，当前解读为“Real yields remain restrictive”。",
+      "impactedAssets": [
+        "估值",
+        "美元",
+        "风格"
+      ],
+      "emailSentAt": null,
+      "metadata": {
+        "metricKey": "real10y",
+        "observationDate": "2026-11-27",
+        "change": 0.06
+      }
+    },
+    {
+      "alertId": "metric-cfbe287869d9",
+      "fingerprint": "metric-release:breakeven10y:2026-11-27",
+      "createdAt": "2026-11-29T03:30:51.949Z",
+      "alertType": "data_release",
+      "severity": "medium",
+      "title": "10Y Breakeven 更新",
+      "body": "10Y Breakeven 发布了新值 2.15 %，当前解读为“Inflation expectations are stable”。",
+      "impactedAssets": [
+        "估值",
+        "美元",
+        "风格"
+      ],
+      "emailSentAt": null,
+      "metadata": {
+        "metricKey": "breakeven10y",
+        "observationDate": "2026-11-27",
+        "change": 0.03
+      }
+    },
+    {
       "alertId": "metric-cf4c06d3eea1",
       "fingerprint": "metric-release:retailSales:2026-10-01",
-      "createdAt": "2026-11-28T04:33:10.010Z",
+      "createdAt": "2026-11-29T03:30:51.948Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Retail Sales YoY 更新",
@@ -21357,7 +21358,7 @@
     {
       "alertId": "metric-5f8146b2e190",
       "fingerprint": "metric-release:nonfarmPayrolls:2026-10-01",
-      "createdAt": "2026-11-28T04:33:10.010Z",
+      "createdAt": "2026-11-29T03:30:51.948Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Nonfarm Payrolls MoM 更新",
@@ -21377,7 +21378,7 @@
     {
       "alertId": "metric-a1e895364c27",
       "fingerprint": "metric-release:unemploymentRate:2026-10-01",
-      "createdAt": "2026-11-28T04:33:10.010Z",
+      "createdAt": "2026-11-29T03:30:51.948Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Unemployment Rate 更新",
@@ -21397,7 +21398,7 @@
     {
       "alertId": "metric-a610d77da058",
       "fingerprint": "metric-release:initialClaims:2026-11-21",
-      "createdAt": "2026-11-28T04:33:10.010Z",
+      "createdAt": "2026-11-29T03:30:51.948Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Initial Jobless Claims 更新",
@@ -21417,7 +21418,7 @@
     {
       "alertId": "metric-1f6d89569d82",
       "fingerprint": "metric-release:joltsOpenings:2026-09-01",
-      "createdAt": "2026-11-28T04:33:10.010Z",
+      "createdAt": "2026-11-29T03:30:51.948Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "JOLTS Openings 更新",
@@ -21437,7 +21438,7 @@
     {
       "alertId": "metric-04dc6eede315",
       "fingerprint": "metric-release:housingStarts:2026-10-01",
-      "createdAt": "2026-11-28T04:33:10.010Z",
+      "createdAt": "2026-11-29T03:30:51.948Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "Housing Starts 更新",
@@ -21457,7 +21458,7 @@
     {
       "alertId": "metric-9458e93c09f0",
       "fingerprint": "metric-release:existingHomeSales:2026-10-01",
-      "createdAt": "2026-11-28T04:33:10.010Z",
+      "createdAt": "2026-11-29T03:30:51.948Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "Existing Home Sales 更新",
@@ -21477,7 +21478,7 @@
     {
       "alertId": "metric-9e882695b1ca",
       "fingerprint": "metric-release:ismManufacturing:2026-10-01",
-      "createdAt": "2026-11-28T04:33:10.010Z",
+      "createdAt": "2026-11-29T03:30:51.948Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Manufacturing Output YoY 更新",
@@ -21497,7 +21498,7 @@
     {
       "alertId": "metric-b3ff64a4ac51",
       "fingerprint": "metric-release:industrialProduction:2026-10-01",
-      "createdAt": "2026-11-28T04:33:10.010Z",
+      "createdAt": "2026-11-29T03:30:51.948Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "Industrial Production YoY 更新",
@@ -21517,7 +21518,7 @@
     {
       "alertId": "metric-aaccbc2d06c4",
       "fingerprint": "metric-release:cpi:2026-10-01",
-      "createdAt": "2026-11-28T04:33:10.010Z",
+      "createdAt": "2026-11-29T03:30:51.948Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Headline CPI YoY 更新",
@@ -21537,7 +21538,7 @@
     {
       "alertId": "metric-b665643af364",
       "fingerprint": "metric-release:coreCpi:2026-10-01",
-      "createdAt": "2026-11-28T04:33:10.010Z",
+      "createdAt": "2026-11-29T03:30:51.948Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Core CPI YoY 更新",
@@ -21557,7 +21558,7 @@
     {
       "alertId": "metric-3033636d30a6",
       "fingerprint": "metric-release:pce:2026-10-01",
-      "createdAt": "2026-11-28T04:33:10.010Z",
+      "createdAt": "2026-11-29T03:30:51.948Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Headline PCE YoY 更新",
@@ -21577,7 +21578,7 @@
     {
       "alertId": "metric-0bdb438d6e84",
       "fingerprint": "metric-release:corePce:2026-10-01",
-      "createdAt": "2026-11-28T04:33:10.010Z",
+      "createdAt": "2026-11-29T03:30:51.948Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Core PCE YoY 更新",
@@ -21597,7 +21598,7 @@
     {
       "alertId": "metric-4193d860df16",
       "fingerprint": "metric-release:shelterCpi:2026-10-01",
-      "createdAt": "2026-11-28T04:33:10.010Z",
+      "createdAt": "2026-11-29T03:30:51.948Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "Shelter CPI YoY 更新",
@@ -21617,7 +21618,7 @@
     {
       "alertId": "metric-62f090574e65",
       "fingerprint": "metric-release:coreServicesExHousing:2026-10-01",
-      "createdAt": "2026-11-28T04:33:10.010Z",
+      "createdAt": "2026-11-29T03:30:51.948Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Services Less Rent of Shelter YoY 更新",
@@ -21637,7 +21638,7 @@
     {
       "alertId": "metric-4cf462b6a7c4",
       "fingerprint": "metric-release:wageGrowth:2026-10-01",
-      "createdAt": "2026-11-28T04:33:10.010Z",
+      "createdAt": "2026-11-29T03:30:51.948Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Average Hourly Earnings YoY 更新",
@@ -21657,7 +21658,7 @@
     {
       "alertId": "metric-23ac89274736",
       "fingerprint": "metric-release:effectiveFedFunds:2026-11-26",
-      "createdAt": "2026-11-28T04:33:10.010Z",
+      "createdAt": "2026-11-29T03:30:51.948Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "Effective Fed Funds 更新",
@@ -21677,7 +21678,7 @@
     {
       "alertId": "metric-ff4ba3b95b0a",
       "fingerprint": "metric-release:dxyBroad:2026-11-20",
-      "createdAt": "2026-11-28T04:33:10.010Z",
+      "createdAt": "2026-11-29T03:30:51.948Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "Broad Dollar Index 更新",
@@ -21692,46 +21693,6 @@
         "metricKey": "dxyBroad",
         "observationDate": "2026-11-20",
         "change": 0.07
-      }
-    },
-    {
-      "alertId": "metric-6ffd3038c1a8",
-      "fingerprint": "metric-release:creditSpread:2026-11-26",
-      "createdAt": "2026-11-28T04:33:10.010Z",
-      "alertType": "data_release",
-      "severity": "high",
-      "title": "US Corporate OAS 更新",
-      "body": "US Corporate OAS 发布了新值 0.99 %，当前解读为“Credit conditions are easy”。",
-      "impactedAssets": [
-        "估值",
-        "美元",
-        "风格"
-      ],
-      "emailSentAt": null,
-      "metadata": {
-        "metricKey": "creditSpread",
-        "observationDate": "2026-11-26",
-        "change": 0
-      }
-    },
-    {
-      "alertId": "metric-abfc6ea7d19f",
-      "fingerprint": "metric-release:sp500:2026-11-25",
-      "createdAt": "2026-11-28T04:33:10.010Z",
-      "alertType": "data_release",
-      "severity": "medium",
-      "title": "S&P 500 更新",
-      "body": "S&P 500 发布了新值 7182.78，当前解读为“Monitoring”。",
-      "impactedAssets": [
-        "估值",
-        "美元",
-        "风格"
-      ],
-      "emailSentAt": null,
-      "metadata": {
-        "metricKey": "sp500",
-        "observationDate": "2026-11-25",
-        "change": -18.31
       }
     }
   ]
