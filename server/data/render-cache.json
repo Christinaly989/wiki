@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T02:55:54.062Z",
-  "generatedAtLocal": "2026/12/25 10:55",
+  "generatedAt": "2026-12-26T02:47:35.125Z",
+  "generatedAtLocal": "2026/12/26 10:47",
   "timeZone": "Asia/Shanghai",
   "headline": {
-    "title": "Retail Sales YoY 相比上期变化 0.64 %到6.25% 后，增长正在降温但尚未失速，通胀黏性还没有真正退去，信用环境仍偏宽松",
+    "title": "Core PCE YoY 相比上期变化 0.09 %到3.41% 后，增长正在降温但尚未失速，通胀黏性还没有真正退去，信用环境仍偏宽松",
     "summary": "增长韧性与通胀黏性并存，higher for longer 风险抬头。 当前更值得盯住的是 24 小时内的新数据与官方表态是否在强化这条主线。"
   },
   "strategy": {
@@ -20,7 +20,7 @@
     },
     "allocationAdvice": {
       "title": "资产与行业分配建议",
-      "summary": "Retail Sales YoY 相比上期变化 0.64 %到6.25% 与 [보도참고자료] 2027년 1월 통화안정증권 발행 계획 共同作用下，当前更适合沿着 Reflation 的主线来配置。",
+      "summary": "Core PCE YoY 相比上期变化 0.09 %到3.41% 与 長期国債買入れ（利回り・価格入札方式）の四半期予定（2027年1～3月） 共同作用下，当前更适合沿着 Reflation 的主线来配置。",
       "bullets": [
         "债券：久期保持偏短或中性，优先现金、短债、TIPS，谨慎追长端。",
         "权益：偏向 financials、energy、industrials、materials 和具备定价权的 quality cyclicals。",
@@ -35,42 +35,42 @@
       "title": "美国 24h",
       "dataUpdates": [
         {
-          "id": "metric-90ac92af80da",
+          "id": "metric-9082319a521f",
           "source": "Dashboard refresh",
-          "title": "Retail Sales YoY 相比上期变化 0.64 %到6.25%",
-          "summary": "Retail Sales YoY 相比上期变化 0.64 %到6.25%",
-          "publishedAt": "2026-12-25T02:55:16.253Z",
-          "publishedAtLocal": "2026/12/25 10:55",
+          "title": "Core PCE YoY 相比上期变化 0.09 %到3.41%",
+          "summary": "Core PCE YoY 相比上期变化 0.09 %到3.41%",
+          "publishedAt": "2026-12-26T02:47:03.905Z",
+          "publishedAtLocal": "2026/12/26 10:47",
           "importance": "high",
           "url": null
         },
         {
-          "id": "metric-7d45b331d434",
+          "id": "metric-032d754c478a",
           "source": "Dashboard refresh",
-          "title": "Nonfarm Payrolls MoM 相比上期变化 150 K jobs到-6K jobs",
-          "summary": "Nonfarm Payrolls MoM 相比上期变化 150 K jobs到-6K jobs",
-          "publishedAt": "2026-12-25T02:55:16.253Z",
-          "publishedAtLocal": "2026/12/25 10:55",
+          "title": "Shelter CPI YoY 相比上期变化 0.29 %到3.67%",
+          "summary": "Shelter CPI YoY 相比上期变化 0.29 %到3.67%",
+          "publishedAt": "2026-12-26T02:47:03.905Z",
+          "publishedAtLocal": "2026/12/26 10:47",
+          "importance": "medium",
+          "url": null
+        },
+        {
+          "id": "metric-27251ba063f2",
+          "source": "Dashboard refresh",
+          "title": "Services Less Rent of Shelter YoY 相比上期变化 0.13 %到3.49%",
+          "summary": "Services Less Rent of Shelter YoY 相比上期变化 0.13 %到3.49%",
+          "publishedAt": "2026-12-26T02:47:03.905Z",
+          "publishedAtLocal": "2026/12/26 10:47",
           "importance": "high",
           "url": null
         },
         {
-          "id": "metric-5e79c6b0dd76",
+          "id": "metric-7e5c13071dd1",
           "source": "Dashboard refresh",
-          "title": "Unemployment Rate 相比上期变化 0.1 %到4%",
-          "summary": "Unemployment Rate 相比上期变化 0.1 %到4%",
-          "publishedAt": "2026-12-25T02:55:16.253Z",
-          "publishedAtLocal": "2026/12/25 10:55",
-          "importance": "high",
-          "url": null
-        },
-        {
-          "id": "metric-7f9084810ccd",
-          "source": "Dashboard refresh",
-          "title": "Initial Jobless Claims 相比上期变化 0 K到181K",
-          "summary": "Initial Jobless Claims 相比上期变化 0 K到181K",
-          "publishedAt": "2026-12-25T02:55:16.253Z",
-          "publishedAtLocal": "2026/12/25 10:55",
+          "title": "Average Hourly Earnings YoY 相比上期变化 0.21 %到2.97%",
+          "summary": "Average Hourly Earnings YoY 相比上期变化 0.21 %到2.97%",
+          "publishedAt": "2026-12-26T02:47:03.905Z",
+          "publishedAtLocal": "2026/12/26 10:47",
           "importance": "high",
           "url": null
         }
@@ -87,42 +87,6 @@
           "url": "https://home.treasury.gov/news/press-releases/sb0721/",
           "category": "news",
           "importance": "medium"
-        },
-        {
-          "id": "U.S. Treasury-9-2026-12-21T21:30:00.000Z",
-          "source": "U.S. Treasury",
-          "region": "us",
-          "title": "Treasury, IRS Issue Final Rules to Protect Refundable Tax Credits from Abuse by Illegal Aliens",
-          "summary": "December 21, 2026 Treasury, IRS Issue Final Rules to Protect Refundable Tax Credits from Abuse by Illegal Aliens",
-          "publishedAt": "2026-12-21T21:30:00.000Z",
-          "publishedAtLocal": "2026/12/22 05:30",
-          "url": "https://home.treasury.gov/news/press-releases/sb0720/",
-          "category": "news",
-          "importance": "medium"
-        },
-        {
-          "id": "Federal Reserve-0-2026-12-21T21:00:00.000Z",
-          "source": "Federal Reserve",
-          "region": "us",
-          "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-          "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-          "publishedAt": "2026-12-21T21:00:00.000Z",
-          "publishedAtLocal": "2026/12/22 05:00",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-          "category": "news",
-          "importance": "medium"
-        },
-        {
-          "id": "U.S. Treasury-10-2026-12-21T16:00:00.000Z",
-          "source": "U.S. Treasury",
-          "region": "us",
-          "title": "Treasury Takes Final Step to Begin Whistleblower Awards",
-          "summary": "December 21, 2026 Treasury Takes Final Step to Begin Whistleblower Awards",
-          "publishedAt": "2026-12-21T16:00:00.000Z",
-          "publishedAtLocal": "2026/12/22 00:00",
-          "url": "https://home.treasury.gov/news/press-releases/sb0719/",
-          "category": "news",
-          "importance": "medium"
         }
       ]
     },
@@ -134,7 +98,7 @@
           "source": "Monitor",
           "title": "最近 24 小时没有新的数据卡片",
           "summary": "下一次刷新后会自动补入。",
-          "publishedAt": "2026-12-25T02:55:16.256Z",
+          "publishedAt": "2026-12-26T02:47:03.906Z",
           "publishedAtLocal": "",
           "importance": "low",
           "url": null
@@ -142,50 +106,50 @@
       ],
       "news": [
         {
-          "id": "BOK-0-2026-12-24T08:00:00.000Z",
-          "source": "BOK",
-          "region": "global",
-          "title": "[보도참고자료] 2027년 1월 통화안정증권 발행 계획",
-          "summary": "* 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
-          "publishedAt": "2026-12-24T08:00:00.000Z",
-          "publishedAtLocal": "2026/12/24 16:00",
-          "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11068156&menuNo=200690",
-          "category": "news",
-          "importance": "medium"
-        },
-        {
-          "id": "ECB-0-2026-12-24T07:00:00.000Z",
-          "source": "ECB",
-          "region": "global",
-          "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-          "summary": "",
-          "publishedAt": "2026-12-24T07:00:00.000Z",
-          "publishedAtLocal": "2026/12/24 15:00",
-          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-          "category": "news",
-          "importance": "medium"
-        },
-        {
-          "id": "BOJ-0-2026-12-24T07:00:00.000Z",
+          "id": "BOJ-0-2026-12-25T08:00:00.000Z",
           "source": "BOJ",
           "region": "global",
-          "title": "「債券市場参加者会合」第25回議事要旨等（2026年12月7、8日）",
+          "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2027年1～3月）",
           "summary": "",
-          "publishedAt": "2026-12-24T07:00:00.000Z",
-          "publishedAtLocal": "2026/12/24 15:00",
-          "url": "https://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf",
+          "publishedAt": "2026-12-25T08:00:00.000Z",
+          "publishedAtLocal": "2026/12/25 16:00",
+          "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
           "category": "news",
           "importance": "medium"
         },
         {
-          "id": "BOJ-1-2026-12-24T06:00:00.000Z",
+          "id": "BOJ-1-2026-12-25T07:00:00.000Z",
           "source": "BOJ",
           "region": "global",
-          "title": "DLT連携サンドボックスの取組み状況～中銀マネーのオンチェーン対応に向けた論点整理と検討状況～",
+          "title": "国債市場の流動性指標（11月）",
           "summary": "",
-          "publishedAt": "2026-12-24T06:00:00.000Z",
-          "publishedAtLocal": "2026/12/24 14:00",
-          "url": "https://www.boj.or.jp/paym/digital/dig261224a1.pdf",
+          "publishedAt": "2026-12-25T07:00:00.000Z",
+          "publishedAtLocal": "2026/12/25 15:00",
+          "url": "http://www.boj.or.jp/paym/bond/ryudo.pdf",
+          "category": "news",
+          "importance": "medium"
+        },
+        {
+          "id": "BOJ-2-2026-12-25T05:00:00.000Z",
+          "source": "BOJ",
+          "region": "global",
+          "title": "（論文）企業物価指数・2025年基準改定の最終案",
+          "summary": "",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "publishedAtLocal": "2026/12/25 13:00",
+          "url": "http://www.boj.or.jp/research/brp/ron_2026/ron261225a.htm",
+          "category": "news",
+          "importance": "medium"
+        },
+        {
+          "id": "BOJ-3-2026-12-25T05:00:00.000Z",
+          "source": "BOJ",
+          "region": "global",
+          "title": "【対談】曹洞宗僧侶 藤田一照氏 vs 氷見野良三副総裁（広報誌「にちぎん」No.88 2026年冬号）",
+          "summary": "",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "publishedAtLocal": "2026/12/25 13:00",
+          "url": "http://www.boj.or.jp/about/koho_nichigin/backnumber/88-5.htm",
           "category": "news",
           "importance": "medium"
         }
@@ -202,10 +166,10 @@
     "generatedAtLocal": null,
     "fingerprint": null,
     "sections": null,
-    "error": "Unterminated string in JSON at position 1132 (line 19 column 14)"
+    "error": "DeepSeek returned empty content"
   },
   "regimeState": {
-    "asOf": "2026-12-25T02:55:16.228Z",
+    "asOf": "2026-12-26T02:47:03.890Z",
     "regime": "Reflation",
     "confidence": 0.83,
     "summary": "增长韧性与通胀黏性并存，higher for longer 风险抬头。",
@@ -243,11 +207,11 @@
   "publishing": {
     "mode": "notion",
     "notionConfigured": true,
-    "lastPublishedAt": "2026-12-25T02:55:55.119Z",
-    "latestPageId": "4416df82-2641-8169-a354-dd28af63dd79",
-    "latestPageUrl": "https://app.notion.com/p/US-Macro-Daily-2026-12-25-Reflation-4416df8226418169a354dd28af63dd79",
-    "latestBriefPath": "/home/runner/work/wiki/wiki/server/logs/notion/2026-12-25-macro-daily.md",
-    "statusText": "Notion synced at 2026/12/25 10:55"
+    "lastPublishedAt": "2026-12-26T02:47:36.055Z",
+    "latestPageId": "4426df82-2641-818e-8742-f490cb432995",
+    "latestPageUrl": "https://app.notion.com/p/US-Macro-Daily-2026-12-26-Reflation-4426df822641818e8742f490cb432995",
+    "latestBriefPath": "/home/runner/work/wiki/wiki/server/logs/notion/2026-12-26-macro-daily.md",
+    "statusText": "Notion synced at 2026/12/26 10:47"
   },
   "warnings": [
     "HTTP 403 for https://www.bls.gov/schedule/news_release/cpi.htm?lv=true",
@@ -257,7 +221,7 @@
     "HTTP 403 for https://www.imf.org/en/News",
     "DeepSeek news digest: DeepSeek returned empty content",
     "JOLTS Openings is stale. Latest observation is 2026-10 (monthly).",
-    "DeepSeek overlay: Unterminated string in JSON at position 1132 (line 19 column 14)"
+    "DeepSeek overlay: DeepSeek returned empty content"
   ],
   "topSignals": [
     {
@@ -21828,249 +21792,9 @@
   },
   "feed": [
     {
-      "alertId": "metric-90ac92af80da",
-      "fingerprint": "metric-release:retailSales:2026-11-01",
-      "createdAt": "2026-12-25T02:55:16.253Z",
-      "alertType": "data_release",
-      "severity": "high",
-      "title": "Retail Sales YoY 更新",
-      "body": "Retail Sales YoY 发布了新值 6.25 %，当前解读为“Consumer demand remains resilient”。",
-      "impactedAssets": [
-        "增长",
-        "Fed",
-        "美股"
-      ],
-      "emailSentAt": null,
-      "metadata": {
-        "metricKey": "retailSales",
-        "observationDate": "2026-11-01",
-        "change": -0.64
-      }
-    },
-    {
-      "alertId": "metric-7d45b331d434",
-      "fingerprint": "metric-release:nonfarmPayrolls:2026-11-01",
-      "createdAt": "2026-12-25T02:55:16.253Z",
-      "alertType": "data_release",
-      "severity": "high",
-      "title": "Nonfarm Payrolls MoM 更新",
-      "body": "Nonfarm Payrolls MoM 发布了新值 -6 K jobs，当前解读为“Hiring is weakening”。",
-      "impactedAssets": [
-        "增长",
-        "Fed",
-        "美股"
-      ],
-      "emailSentAt": null,
-      "metadata": {
-        "metricKey": "nonfarmPayrolls",
-        "observationDate": "2026-11-01",
-        "change": -150
-      }
-    },
-    {
-      "alertId": "metric-5e79c6b0dd76",
-      "fingerprint": "metric-release:unemploymentRate:2026-11-01",
-      "createdAt": "2026-12-25T02:55:16.253Z",
-      "alertType": "data_release",
-      "severity": "high",
-      "title": "Unemployment Rate 更新",
-      "body": "Unemployment Rate 发布了新值 4 %，当前解读为“Labor market remains tight”。",
-      "impactedAssets": [
-        "增长",
-        "Fed",
-        "美股"
-      ],
-      "emailSentAt": null,
-      "metadata": {
-        "metricKey": "unemploymentRate",
-        "observationDate": "2026-11-01",
-        "change": -0.1
-      }
-    },
-    {
-      "alertId": "metric-7f9084810ccd",
-      "fingerprint": "metric-release:initialClaims:2026-12-19",
-      "createdAt": "2026-12-25T02:55:16.253Z",
-      "alertType": "data_release",
-      "severity": "high",
-      "title": "Initial Jobless Claims 更新",
-      "body": "Initial Jobless Claims 发布了新值 181 K，当前解读为“Layoff pressure remains low”。",
-      "impactedAssets": [
-        "增长",
-        "Fed",
-        "美股"
-      ],
-      "emailSentAt": null,
-      "metadata": {
-        "metricKey": "initialClaims",
-        "observationDate": "2026-12-19",
-        "change": 0
-      }
-    },
-    {
-      "alertId": "metric-6f3b32942558",
-      "fingerprint": "metric-release:joltsOpenings:2026-10-01",
-      "createdAt": "2026-12-25T02:55:16.253Z",
-      "alertType": "data_release",
-      "severity": "medium",
-      "title": "JOLTS Openings 更新",
-      "body": "JOLTS Openings 发布了新值 7739 K，当前解读为“Monitoring”。",
-      "impactedAssets": [
-        "增长",
-        "Fed",
-        "美股"
-      ],
-      "emailSentAt": null,
-      "metadata": {
-        "metricKey": "joltsOpenings",
-        "observationDate": "2026-10-01",
-        "change": 214
-      }
-    },
-    {
-      "alertId": "metric-23c727fd6bff",
-      "fingerprint": "metric-release:housingStarts:2026-11-01",
-      "createdAt": "2026-12-25T02:55:16.253Z",
-      "alertType": "data_release",
-      "severity": "medium",
-      "title": "Housing Starts 更新",
-      "body": "Housing Starts 发布了新值 1191 K，当前解读为“Monitoring”。",
-      "impactedAssets": [
-        "增长",
-        "Fed",
-        "美股"
-      ],
-      "emailSentAt": null,
-      "metadata": {
-        "metricKey": "housingStarts",
-        "observationDate": "2026-11-01",
-        "change": -91
-      }
-    },
-    {
-      "alertId": "metric-0cefbcc9c21f",
-      "fingerprint": "metric-release:existingHomeSales:2026-11-01",
-      "createdAt": "2026-12-25T02:55:16.253Z",
-      "alertType": "data_release",
-      "severity": "medium",
-      "title": "Existing Home Sales 更新",
-      "body": "Existing Home Sales 发布了新值 3.49 M，当前解读为“Monitoring”。",
-      "impactedAssets": [
-        "增长",
-        "Fed",
-        "美股"
-      ],
-      "emailSentAt": null,
-      "metadata": {
-        "metricKey": "existingHomeSales",
-        "observationDate": "2026-11-01",
-        "change": -0.23
-      }
-    },
-    {
-      "alertId": "metric-ca7f69860004",
-      "fingerprint": "metric-release:ismManufacturing:2026-11-01",
-      "createdAt": "2026-12-25T02:55:16.253Z",
-      "alertType": "data_release",
-      "severity": "high",
-      "title": "Manufacturing Output YoY 更新",
-      "body": "Manufacturing Output YoY 发布了新值 2.37 %，当前解读为“Factory activity is expanding”。",
-      "impactedAssets": [
-        "增长",
-        "Fed",
-        "美股"
-      ],
-      "emailSentAt": null,
-      "metadata": {
-        "metricKey": "ismManufacturing",
-        "observationDate": "2026-11-01",
-        "change": 0.02
-      }
-    },
-    {
-      "alertId": "metric-18904fdb856f",
-      "fingerprint": "metric-release:industrialProduction:2026-11-01",
-      "createdAt": "2026-12-25T02:55:16.253Z",
-      "alertType": "data_release",
-      "severity": "medium",
-      "title": "Industrial Production YoY 更新",
-      "body": "Industrial Production YoY 发布了新值 1.84 %，当前解读为“Monitoring”。",
-      "impactedAssets": [
-        "增长",
-        "Fed",
-        "美股"
-      ],
-      "emailSentAt": null,
-      "metadata": {
-        "metricKey": "industrialProduction",
-        "observationDate": "2026-11-01",
-        "change": 0.01
-      }
-    },
-    {
-      "alertId": "metric-932d9711f2a5",
-      "fingerprint": "metric-release:cpi:2026-11-01",
-      "createdAt": "2026-12-25T02:55:16.253Z",
-      "alertType": "data_release",
-      "severity": "high",
-      "title": "Headline CPI YoY 更新",
-      "body": "Headline CPI YoY 发布了新值 3.68 %，当前解读为“Inflation is running hot”。",
-      "impactedAssets": [
-        "增长",
-        "Fed",
-        "美股"
-      ],
-      "emailSentAt": null,
-      "metadata": {
-        "metricKey": "cpi",
-        "observationDate": "2026-11-01",
-        "change": -0.23
-      }
-    },
-    {
-      "alertId": "metric-042702ef893b",
-      "fingerprint": "metric-release:coreCpi:2026-11-01",
-      "createdAt": "2026-12-25T02:55:16.253Z",
-      "alertType": "data_release",
-      "severity": "high",
-      "title": "Core CPI YoY 更新",
-      "body": "Core CPI YoY 发布了新值 2.89 %，当前解读为“Inflation remains sticky”。",
-      "impactedAssets": [
-        "增长",
-        "Fed",
-        "美股"
-      ],
-      "emailSentAt": null,
-      "metadata": {
-        "metricKey": "coreCpi",
-        "observationDate": "2026-11-01",
-        "change": 0.13
-      }
-    },
-    {
-      "alertId": "metric-c7cf3520d2dc",
-      "fingerprint": "metric-release:pce:2026-11-01",
-      "createdAt": "2026-12-25T02:55:16.253Z",
-      "alertType": "data_release",
-      "severity": "high",
-      "title": "Headline PCE YoY 更新",
-      "body": "Headline PCE YoY 发布了新值 3.75 %，当前解读为“Inflation is running hot”。",
-      "impactedAssets": [
-        "增长",
-        "Fed",
-        "美股"
-      ],
-      "emailSentAt": null,
-      "metadata": {
-        "metricKey": "pce",
-        "observationDate": "2026-11-01",
-        "change": -0.15
-      }
-    },
-    {
       "alertId": "metric-9082319a521f",
       "fingerprint": "metric-release:corePce:2026-11-01",
-      "createdAt": "2026-12-25T02:55:16.253Z",
+      "createdAt": "2026-12-26T02:47:03.905Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Core PCE YoY 更新",
@@ -22090,7 +21814,7 @@
     {
       "alertId": "metric-032d754c478a",
       "fingerprint": "metric-release:shelterCpi:2026-11-01",
-      "createdAt": "2026-12-25T02:55:16.253Z",
+      "createdAt": "2026-12-26T02:47:03.905Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "Shelter CPI YoY 更新",
@@ -22110,7 +21834,7 @@
     {
       "alertId": "metric-27251ba063f2",
       "fingerprint": "metric-release:coreServicesExHousing:2026-11-01",
-      "createdAt": "2026-12-25T02:55:16.253Z",
+      "createdAt": "2026-12-26T02:47:03.905Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Services Less Rent of Shelter YoY 更新",
@@ -22130,7 +21854,7 @@
     {
       "alertId": "metric-7e5c13071dd1",
       "fingerprint": "metric-release:wageGrowth:2026-11-01",
-      "createdAt": "2026-12-25T02:55:16.253Z",
+      "createdAt": "2026-12-26T02:47:03.905Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Average Hourly Earnings YoY 更新",
@@ -22150,7 +21874,7 @@
     {
       "alertId": "metric-934693c50cf7",
       "fingerprint": "metric-release:effectiveFedFunds:2026-12-22",
-      "createdAt": "2026-12-25T02:55:16.253Z",
+      "createdAt": "2026-12-26T02:47:03.905Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "Effective Fed Funds 更新",
@@ -22170,7 +21894,7 @@
     {
       "alertId": "metric-236836f6d866",
       "fingerprint": "metric-release:dxyBroad:2026-12-18",
-      "createdAt": "2026-12-25T02:55:16.253Z",
+      "createdAt": "2026-12-26T02:47:03.905Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "Broad Dollar Index 更新",
@@ -22190,7 +21914,7 @@
     {
       "alertId": "metric-59f5cc683a77",
       "fingerprint": "metric-release:creditSpread:2026-12-23",
-      "createdAt": "2026-12-25T02:55:16.253Z",
+      "createdAt": "2026-12-26T02:47:03.905Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "US Corporate OAS 更新",
@@ -22210,7 +21934,7 @@
     {
       "alertId": "metric-e17c3169385a",
       "fingerprint": "metric-release:sp500:2026-12-23",
-      "createdAt": "2026-12-25T02:55:16.253Z",
+      "createdAt": "2026-12-26T02:47:03.905Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "S&P 500 更新",
@@ -22225,6 +21949,246 @@
         "metricKey": "sp500",
         "observationDate": "2026-12-23",
         "change": 60.37
+      }
+    },
+    {
+      "alertId": "metric-bc4d91b21810",
+      "fingerprint": "metric-release:treasury2y:2026-12-24",
+      "createdAt": "2026-12-26T02:47:03.905Z",
+      "alertType": "data_release",
+      "severity": "high",
+      "title": "2Y Treasury 更新",
+      "body": "2Y Treasury 发布了新值 4.85 %，当前解读为“Monitoring”。",
+      "impactedAssets": [
+        "估值",
+        "美元",
+        "风格"
+      ],
+      "emailSentAt": null,
+      "metadata": {
+        "metricKey": "treasury2y",
+        "observationDate": "2026-12-24",
+        "change": -0.01
+      }
+    },
+    {
+      "alertId": "metric-eae61c720551",
+      "fingerprint": "metric-release:treasury10y:2026-12-24",
+      "createdAt": "2026-12-26T02:47:03.905Z",
+      "alertType": "data_release",
+      "severity": "high",
+      "title": "10Y Treasury 更新",
+      "body": "10Y Treasury 发布了新值 5.04 %，当前解读为“Long-end valuation pressure is high”。",
+      "impactedAssets": [
+        "估值",
+        "美元",
+        "风格"
+      ],
+      "emailSentAt": null,
+      "metadata": {
+        "metricKey": "treasury10y",
+        "observationDate": "2026-12-24",
+        "change": 0.01
+      }
+    },
+    {
+      "alertId": "metric-18da537d422d",
+      "fingerprint": "metric-release:treasury30y:2026-12-24",
+      "createdAt": "2026-12-26T02:47:03.905Z",
+      "alertType": "data_release",
+      "severity": "medium",
+      "title": "30Y Treasury 更新",
+      "body": "30Y Treasury 发布了新值 5.43 %，当前解读为“Monitoring”。",
+      "impactedAssets": [
+        "估值",
+        "美元",
+        "风格"
+      ],
+      "emailSentAt": null,
+      "metadata": {
+        "metricKey": "treasury30y",
+        "observationDate": "2026-12-24",
+        "change": 0.01
+      }
+    },
+    {
+      "alertId": "metric-85467b2b8474",
+      "fingerprint": "metric-release:curve2s10s:2026-12-24",
+      "createdAt": "2026-12-26T02:47:03.905Z",
+      "alertType": "data_release",
+      "severity": "high",
+      "title": "2s10s Curve 更新",
+      "body": "2s10s Curve 发布了新值 19 bp，当前解读为“Curve has re-steepened”。",
+      "impactedAssets": [
+        "估值",
+        "美元",
+        "风格"
+      ],
+      "emailSentAt": null,
+      "metadata": {
+        "metricKey": "curve2s10s",
+        "observationDate": "2026-12-24",
+        "change": 2
+      }
+    },
+    {
+      "alertId": "metric-db40e02873c4",
+      "fingerprint": "metric-release:real10y:2026-12-24",
+      "createdAt": "2026-12-26T02:47:03.905Z",
+      "alertType": "data_release",
+      "severity": "high",
+      "title": "10Y Real Yield 更新",
+      "body": "10Y Real Yield 发布了新值 2.87 %，当前解读为“Real yields remain restrictive”。",
+      "impactedAssets": [
+        "估值",
+        "美元",
+        "风格"
+      ],
+      "emailSentAt": null,
+      "metadata": {
+        "metricKey": "real10y",
+        "observationDate": "2026-12-24",
+        "change": 0.01
+      }
+    },
+    {
+      "alertId": "metric-cc58dab71958",
+      "fingerprint": "metric-release:breakeven10y:2026-12-24",
+      "createdAt": "2026-12-26T02:47:03.905Z",
+      "alertType": "data_release",
+      "severity": "medium",
+      "title": "10Y Breakeven 更新",
+      "body": "10Y Breakeven 发布了新值 2.17 %，当前解读为“Inflation expectations are stable”。",
+      "impactedAssets": [
+        "估值",
+        "美元",
+        "风格"
+      ],
+      "emailSentAt": null,
+      "metadata": {
+        "metricKey": "breakeven10y",
+        "observationDate": "2026-12-24",
+        "change": 0
+      }
+    },
+    {
+      "alertId": "metric-90ac92af80da",
+      "fingerprint": "metric-release:retailSales:2026-11-01",
+      "createdAt": "2026-12-26T02:47:03.904Z",
+      "alertType": "data_release",
+      "severity": "high",
+      "title": "Retail Sales YoY 更新",
+      "body": "Retail Sales YoY 发布了新值 6.25 %，当前解读为“Consumer demand remains resilient”。",
+      "impactedAssets": [
+        "增长",
+        "Fed",
+        "美股"
+      ],
+      "emailSentAt": null,
+      "metadata": {
+        "metricKey": "retailSales",
+        "observationDate": "2026-11-01",
+        "change": -0.64
+      }
+    },
+    {
+      "alertId": "metric-7d45b331d434",
+      "fingerprint": "metric-release:nonfarmPayrolls:2026-11-01",
+      "createdAt": "2026-12-26T02:47:03.904Z",
+      "alertType": "data_release",
+      "severity": "high",
+      "title": "Nonfarm Payrolls MoM 更新",
+      "body": "Nonfarm Payrolls MoM 发布了新值 -6 K jobs，当前解读为“Hiring is weakening”。",
+      "impactedAssets": [
+        "增长",
+        "Fed",
+        "美股"
+      ],
+      "emailSentAt": null,
+      "metadata": {
+        "metricKey": "nonfarmPayrolls",
+        "observationDate": "2026-11-01",
+        "change": -150
+      }
+    },
+    {
+      "alertId": "metric-5e79c6b0dd76",
+      "fingerprint": "metric-release:unemploymentRate:2026-11-01",
+      "createdAt": "2026-12-26T02:47:03.904Z",
+      "alertType": "data_release",
+      "severity": "high",
+      "title": "Unemployment Rate 更新",
+      "body": "Unemployment Rate 发布了新值 4 %，当前解读为“Labor market remains tight”。",
+      "impactedAssets": [
+        "增长",
+        "Fed",
+        "美股"
+      ],
+      "emailSentAt": null,
+      "metadata": {
+        "metricKey": "unemploymentRate",
+        "observationDate": "2026-11-01",
+        "change": -0.1
+      }
+    },
+    {
+      "alertId": "metric-7f9084810ccd",
+      "fingerprint": "metric-release:initialClaims:2026-12-19",
+      "createdAt": "2026-12-26T02:47:03.904Z",
+      "alertType": "data_release",
+      "severity": "high",
+      "title": "Initial Jobless Claims 更新",
+      "body": "Initial Jobless Claims 发布了新值 181 K，当前解读为“Layoff pressure remains low”。",
+      "impactedAssets": [
+        "增长",
+        "Fed",
+        "美股"
+      ],
+      "emailSentAt": null,
+      "metadata": {
+        "metricKey": "initialClaims",
+        "observationDate": "2026-12-19",
+        "change": 0
+      }
+    },
+    {
+      "alertId": "metric-6f3b32942558",
+      "fingerprint": "metric-release:joltsOpenings:2026-10-01",
+      "createdAt": "2026-12-26T02:47:03.904Z",
+      "alertType": "data_release",
+      "severity": "medium",
+      "title": "JOLTS Openings 更新",
+      "body": "JOLTS Openings 发布了新值 7739 K，当前解读为“Monitoring”。",
+      "impactedAssets": [
+        "增长",
+        "Fed",
+        "美股"
+      ],
+      "emailSentAt": null,
+      "metadata": {
+        "metricKey": "joltsOpenings",
+        "observationDate": "2026-10-01",
+        "change": 214
+      }
+    },
+    {
+      "alertId": "metric-23c727fd6bff",
+      "fingerprint": "metric-release:housingStarts:2026-11-01",
+      "createdAt": "2026-12-26T02:47:03.904Z",
+      "alertType": "data_release",
+      "severity": "medium",
+      "title": "Housing Starts 更新",
+      "body": "Housing Starts 发布了新值 1191 K，当前解读为“Monitoring”。",
+      "impactedAssets": [
+        "增长",
+        "Fed",
+        "美股"
+      ],
+      "emailSentAt": null,
+      "metadata": {
+        "metricKey": "housingStarts",
+        "observationDate": "2026-11-01",
+        "change": -91
       }
     }
   ]
