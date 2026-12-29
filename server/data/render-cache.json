@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T02:42:56.999Z",
-  "generatedAtLocal": "2026/12/28 10:42",
+  "generatedAt": "2026-12-29T04:35:32.427Z",
+  "generatedAtLocal": "2026/12/29 12:35",
   "timeZone": "Asia/Shanghai",
   "headline": {
-    "title": "Manufacturing Output YoY 相比上期变化 0.02 %到2.37% 后，增长正在降温但尚未失速，通胀黏性还没有真正退去，信用环境仍偏宽松",
+    "title": "Retail Sales YoY 相比上期变化 0.64 %到6.25% 后，增长正在降温但尚未失速，通胀黏性还没有真正退去，信用环境仍偏宽松",
     "summary": "增长韧性与通胀黏性并存，higher for longer 风险抬头。 当前更值得盯住的是 24 小时内的新数据与官方表态是否在强化这条主线。"
   },
   "strategy": {
@@ -20,7 +20,7 @@
     },
     "allocationAdvice": {
       "title": "资产与行业分配建议",
-      "summary": "Manufacturing Output YoY 相比上期变化 0.02 %到2.37% 与 日本央行货币政策会议意见摘要（12月17-18日） 共同作用下，当前更适合沿着 Reflation 的主线来配置。",
+      "summary": "Retail Sales YoY 相比上期变化 0.64 %到6.25% 与 2026년 11월 금융기관 가중평균금리 共同作用下，当前更适合沿着 Reflation 的主线来配置。",
       "bullets": [
         "债券：久期保持偏短或中性，优先现金、短债、TIPS，谨慎追长端。",
         "权益：偏向 financials、energy、industrials、materials 和具备定价权的 quality cyclicals。",
@@ -35,42 +35,42 @@
       "title": "美国 24h",
       "dataUpdates": [
         {
-          "id": "metric-ca7f69860004",
+          "id": "metric-90ac92af80da",
           "source": "Dashboard refresh",
-          "title": "Manufacturing Output YoY 相比上期变化 0.02 %到2.37%",
-          "summary": "Manufacturing Output YoY 相比上期变化 0.02 %到2.37%",
-          "publishedAt": "2026-12-28T02:42:01.341Z",
-          "publishedAtLocal": "2026/12/28 10:42",
+          "title": "Retail Sales YoY 相比上期变化 0.64 %到6.25%",
+          "summary": "Retail Sales YoY 相比上期变化 0.64 %到6.25%",
+          "publishedAt": "2026-12-29T04:34:45.018Z",
+          "publishedAtLocal": "2026/12/29 12:34",
           "importance": "high",
           "url": null
         },
         {
-          "id": "metric-18904fdb856f",
+          "id": "metric-7d45b331d434",
           "source": "Dashboard refresh",
-          "title": "Industrial Production YoY 相比上期变化 0.01 %到1.84%",
-          "summary": "Industrial Production YoY 相比上期变化 0.01 %到1.84%",
-          "publishedAt": "2026-12-28T02:42:01.341Z",
-          "publishedAtLocal": "2026/12/28 10:42",
-          "importance": "medium",
-          "url": null
-        },
-        {
-          "id": "metric-932d9711f2a5",
-          "source": "Dashboard refresh",
-          "title": "Headline CPI YoY 相比上期变化 0.23 %到3.68%",
-          "summary": "Headline CPI YoY 相比上期变化 0.23 %到3.68%",
-          "publishedAt": "2026-12-28T02:42:01.341Z",
-          "publishedAtLocal": "2026/12/28 10:42",
+          "title": "Nonfarm Payrolls MoM 相比上期变化 150 K jobs到-6K jobs",
+          "summary": "Nonfarm Payrolls MoM 相比上期变化 150 K jobs到-6K jobs",
+          "publishedAt": "2026-12-29T04:34:45.018Z",
+          "publishedAtLocal": "2026/12/29 12:34",
           "importance": "high",
           "url": null
         },
         {
-          "id": "metric-042702ef893b",
+          "id": "metric-5e79c6b0dd76",
           "source": "Dashboard refresh",
-          "title": "Core CPI YoY 相比上期变化 0.13 %到2.89%",
-          "summary": "Core CPI YoY 相比上期变化 0.13 %到2.89%",
-          "publishedAt": "2026-12-28T02:42:01.341Z",
-          "publishedAtLocal": "2026/12/28 10:42",
+          "title": "Unemployment Rate 相比上期变化 0.1 %到4%",
+          "summary": "Unemployment Rate 相比上期变化 0.1 %到4%",
+          "publishedAt": "2026-12-29T04:34:45.018Z",
+          "publishedAtLocal": "2026/12/29 12:34",
+          "importance": "high",
+          "url": null
+        },
+        {
+          "id": "metric-7f9084810ccd",
+          "source": "Dashboard refresh",
+          "title": "Initial Jobless Claims 相比上期变化 0 K到181K",
+          "summary": "Initial Jobless Claims 相比上期变化 0 K到181K",
+          "publishedAt": "2026-12-29T04:34:45.018Z",
+          "publishedAtLocal": "2026/12/29 12:34",
           "importance": "high",
           "url": null
         }
@@ -81,7 +81,7 @@
           "source": "Monitor",
           "title": "最近 24 小时没有新的官方宏观新闻",
           "summary": "如果外部源站有更新，这里会自动出现。",
-          "publishedAt": "2026-12-28T02:42:01.343Z",
+          "publishedAt": "2026-12-29T04:34:45.020Z",
           "publishedAtLocal": "",
           "importance": "low",
           "url": null
@@ -96,7 +96,7 @@
           "source": "Monitor",
           "title": "最近 24 小时没有新的数据卡片",
           "summary": "下一次刷新后会自动补入。",
-          "publishedAt": "2026-12-28T02:42:01.343Z",
+          "publishedAt": "2026-12-29T04:34:45.020Z",
           "publishedAtLocal": "",
           "importance": "low",
           "url": null
@@ -104,68 +104,52 @@
       ],
       "news": [
         {
-          "id": "BOJ-0-2026-12-27T23:50:00.000Z",
-          "source": "BOJ",
-          "region": "global",
-          "title": "金融政策決定会合における主な意見（12月17、18日開催分）",
-          "summary": "",
-          "publishedAt": "2026-12-27T23:50:00.000Z",
-          "publishedAtLocal": "2026/12/28 07:50",
-          "url": "http://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
-          "category": "news",
-          "importance": "medium",
-          "displayTitle": "日本央行货币政策会议意见摘要（12月17-18日）",
-          "displaySummary": "日本央行公布12月会议意见摘要，反映委员对通胀和加息时机的讨论，为后续政策路径提供线索。",
-          "originalLanguage": "ja",
-          "translationSource": "deepseek"
-        },
-        {
-          "id": "BOK-0-2026-12-27T03:00:00.000Z",
+          "id": "BOK-0-2026-12-29T03:00:00.000Z",
           "source": "BOK",
           "region": "global",
-          "title": "[보도자료] 2027년 통화신용정책 운영방향",
-          "summary": "□ 2026년 12월 23일 한국은행 금융통화위원회는 「2027년 통화신용정책 운영방향」을 붙임과 같이 의결하였음 ※ 자세한 내용은 첨부파일을 참고해 주시기 바랍니다.&nbsp;",
-          "publishedAt": "2026-12-27T03:00:00.000Z",
-          "publishedAtLocal": "2026/12/27 11:00",
-          "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068190&menuNo=200690",
+          "title": "2026년 11월 금융기관 가중평균금리",
+          "summary": "□ 2026년 11월중 예금은행의 신규취급액 기준 저축성수신금리는 연 3.73%로 전월대비 0.11%p 상승하였으며, 대출금리는 연 4.83%로 전월대비 0.19%p 상승 &nbsp; &nbsp;― 2026년 11월말 잔액 기준 총수신금리는 연 2.45%로 전월말대비 0.09%p 상승하였으며, 총대출금리는 연 4.66%로 전월말대비 0.10%p 상승 □ 자세한 내용은 &lt;붙임&gt; 참조",
+          "publishedAt": "2026-12-29T03:00:00.000Z",
+          "publishedAtLocal": "2026/12/29 11:00",
+          "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11068264&menuNo=200690",
           "category": "news",
-          "importance": "medium",
-          "displayTitle": "韩国央行公布2027年货币信贷政策运行方向",
-          "displaySummary": "韩国央行金融货币委员会12月23日通过2027年货币信贷政策运行方向，明确政策重点，为明年利率与流动性管理定调。",
-          "originalLanguage": "ko",
-          "translationSource": "deepseek"
+          "importance": "medium"
         },
         {
-          "id": "BOJ-1-2026-12-25T08:00:00.000Z",
+          "id": "BOJ-0-2026-12-28T23:50:00.000Z",
           "source": "BOJ",
           "region": "global",
-          "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2027年1～3月）",
+          "title": "貸出約定平均金利（11月）",
           "summary": "",
-          "publishedAt": "2026-12-25T08:00:00.000Z",
-          "publishedAtLocal": "2026/12/25 16:00",
-          "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+          "publishedAt": "2026-12-28T23:50:00.000Z",
+          "publishedAtLocal": "2026/12/29 07:50",
+          "url": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2611.pdf",
           "category": "news",
-          "importance": "medium",
-          "displayTitle": "日本央行2027年1—3月长期国债买入（收益率/价格招标）季度计划",
-          "displaySummary": "日本央行公布下一季度国债买入计划，市场可据此判断日债购买节奏及收益率曲线管理意图。",
-          "originalLanguage": "ja",
-          "translationSource": "deepseek"
+          "importance": "medium"
         },
         {
-          "id": "BOJ-2-2026-12-25T07:00:00.000Z",
-          "source": "BOJ",
+          "id": "BOK-1-2026-12-28T21:00:00.000Z",
+          "source": "BOK",
           "region": "global",
-          "title": "国債市場の流動性指標（11月）",
-          "summary": "",
-          "publishedAt": "2026-12-25T07:00:00.000Z",
-          "publishedAtLocal": "2026/12/25 15:00",
-          "url": "http://www.boj.or.jp/paym/bond/ryudo.pdf",
+          "title": "2026년 12월 기업경기조사 결과 및 경제심리지수(ESI)",
+          "summary": "□ 2026년 12월 기업심리지수는 제조업이 전월대비 4.0p 하락한 100.8을, 비제조업은 전월대비 1.9p 하락한 100.6을 기록 □ 2026년 12월 경제심리지수는 전월에 비해 2.2p 하락한 97.7을 기록 ※ 자세한 내용은 &lt;첨부파일&gt;을 참조하시기 바랍니다.",
+          "publishedAt": "2026-12-28T21:00:00.000Z",
+          "publishedAtLocal": "2026/12/29 05:00",
+          "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11068254&menuNo=200690",
           "category": "news",
-          "importance": "medium",
-          "displayTitle": "日本国债市场流动性指标（11月）",
-          "displaySummary": "日本央行公布11月国债市场流动性指标，用于评估日债市场运行状况，若流动性恶化可能影响央行操作和收益率波动。",
-          "originalLanguage": "ja",
-          "translationSource": "deepseek"
+          "importance": "medium"
+        },
+        {
+          "id": "BOK-2-2026-12-28T05:00:00.000Z",
+          "source": "BOK",
+          "region": "global",
+          "title": "[보도참고자료] 외환당국, 국민연금과 650억달러 한도의 외환스왑 거래를 2027년말까지 연장하기로 합의",
+          "summary": "* 자세한 내용은 첨부파일을 참조하시기 바랍니다.",
+          "publishedAt": "2026-12-28T05:00:00.000Z",
+          "publishedAtLocal": "2026/12/28 13:00",
+          "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11068208&menuNo=200690",
+          "category": "news",
+          "importance": "medium"
         }
       ]
     }
@@ -180,10 +164,10 @@
     "generatedAtLocal": null,
     "fingerprint": null,
     "sections": null,
-    "error": "Unterminated string in JSON at position 1133 (line 26 column 72)"
+    "error": "Unterminated string in JSON at position 1007 (line 23 column 6)"
   },
   "regimeState": {
-    "asOf": "2026-12-28T02:42:01.313Z",
+    "asOf": "2026-12-29T04:34:44.995Z",
     "regime": "Reflation",
     "confidence": 0.83,
     "summary": "增长韧性与通胀黏性并存，higher for longer 风险抬头。",
@@ -221,21 +205,21 @@
   "publishing": {
     "mode": "notion",
     "notionConfigured": true,
-    "lastPublishedAt": "2026-12-28T02:42:58.185Z",
-    "latestPageId": "4446df82-2641-8197-a5a1-c507bdc6a87a",
-    "latestPageUrl": "https://app.notion.com/p/US-Macro-Daily-2026-12-28-Reflation-4446df8226418197a5a1c507bdc6a87a",
-    "latestBriefPath": "/home/runner/work/wiki/wiki/server/logs/notion/2026-12-28-macro-daily.md",
-    "statusText": "Notion synced at 2026/12/28 10:42"
+    "lastPublishedAt": "2026-12-29T04:35:33.574Z",
+    "latestPageId": "4456df82-2641-81b7-92c8-c25ab837cce4",
+    "latestPageUrl": "https://app.notion.com/p/US-Macro-Daily-2026-12-29-Reflation-4456df82264181b792c8c25ab837cce4",
+    "latestBriefPath": "/home/runner/work/wiki/wiki/server/logs/notion/2026-12-29-macro-daily.md",
+    "statusText": "Notion synced at 2026/12/29 12:35"
   },
   "warnings": [
     "HTTP 403 for https://www.bls.gov/schedule/news_release/cpi.htm?lv=true",
     "HTTP 403 for https://www.bls.gov/schedule/news_release/empsit.htm?lv=true",
     "HTTP 403 for https://www.bls.gov/schedule/news_release/ppi.htm?lv=true",
     "Fed release calendar: Invalid time value",
-    "HTTP 404 for https://www.federalreserve.gov/feeds/press_all.xml",
     "HTTP 403 for https://www.imf.org/en/News",
+    "DeepSeek news digest: Expected double-quoted property name in JSON at position 888 (line 24 column 6)",
     "JOLTS Openings is stale. Latest observation is 2026-10 (monthly).",
-    "DeepSeek overlay: Unterminated string in JSON at position 1133 (line 26 column 72)"
+    "DeepSeek overlay: Unterminated string in JSON at position 1007 (line 23 column 6)"
   ],
   "topSignals": [
     {
@@ -3080,32 +3064,17 @@
           "importance": "medium",
           "marketSignal": "Monitoring",
           "latest": {
-            "date": "2026-12-22",
+            "date": "2026-12-25",
             "value": 4.14,
             "rawValue": 4.14
           },
           "previous": {
-            "date": "2026-12-21",
+            "date": "2026-12-24",
             "value": 4.14,
             "rawValue": 4.14
           },
           "change": 0,
           "history": [
-            {
-              "date": "2026-10-24",
-              "value": 3.88,
-              "rawValue": 3.88
-            },
-            {
-              "date": "2026-10-25",
-              "value": 3.88,
-              "rawValue": 3.88
-            },
-            {
-              "date": "2026-10-26",
-              "value": 3.88,
-              "rawValue": 3.88
-            },
             {
               "date": "2026-10-27",
               "value": 3.88,
@@ -3390,12 +3359,27 @@
               "date": "2026-12-22",
               "value": 4.14,
               "rawValue": 4.14
+            },
+            {
+              "date": "2026-12-23",
+              "value": 4.14,
+              "rawValue": 4.14
+            },
+            {
+              "date": "2026-12-24",
+              "value": 4.14,
+              "rawValue": 4.14
+            },
+            {
+              "date": "2026-12-25",
+              "value": 4.14,
+              "rawValue": 4.14
             }
           ],
           "valueText": "4.14%",
           "changeText": "0%",
           "changeDirection": "flat",
-          "asOfText": "2026-12-22",
+          "asOfText": "2026-12-25",
           "isStale": false,
           "statusLabel": "Caution",
           "statusTone": "caution",
@@ -5760,12 +5744,12 @@
           "importance": "medium",
           "marketSignal": "Inflation expectations are stable",
           "latest": {
-            "date": "2026-12-24",
+            "date": "2026-12-28",
             "value": 2.17,
             "rawValue": 2.17
           },
           "previous": {
-            "date": "2026-12-23",
+            "date": "2026-12-24",
             "value": 2.17
           },
           "change": 0,
@@ -8244,12 +8228,17 @@
               "date": "2026-12-24",
               "value": 2.17,
               "rawValue": 2.17
+            },
+            {
+              "date": "2026-12-28",
+              "value": 2.17,
+              "rawValue": 2.17
             }
           ],
           "valueText": "2.17%",
           "changeText": "0%",
           "changeDirection": "flat",
-          "asOfText": "2026-12-24",
+          "asOfText": "2026-12-28",
           "isStale": false,
           "statusLabel": "Healthy",
           "statusTone": "positive",
@@ -8268,15 +8257,15 @@
           "importance": "high",
           "marketSignal": "Real yields are restrictive",
           "latest": {
-            "date": "2026-12-24",
+            "date": "2026-12-28",
             "value": 2.87,
             "rawValue": 2.87
           },
           "previous": {
-            "date": "2026-12-23",
-            "value": 2.86
+            "date": "2026-12-24",
+            "value": 2.87
           },
-          "change": 0.01,
+          "change": 0,
           "history": [
             {
               "date": "2025-01-02",
@@ -10752,16 +10741,21 @@
               "date": "2026-12-24",
               "value": 2.87,
               "rawValue": 2.87
+            },
+            {
+              "date": "2026-12-28",
+              "value": 2.87,
+              "rawValue": 2.87
             }
           ],
           "valueText": "2.87%",
-          "changeText": "+0.01%",
-          "changeDirection": "up",
-          "asOfText": "2026-12-24",
+          "changeText": "0%",
+          "changeDirection": "flat",
+          "asOfText": "2026-12-28",
           "isStale": false,
           "statusLabel": "Caution",
           "statusTone": "caution",
-          "brief": "Momentum is improving; real-rate pressure is unfriendly for long-duration assets"
+          "brief": "Momentum is unchanged; real-rate pressure is unfriendly for long-duration assets"
         },
         {
           "key": "curve2s10s",
@@ -10776,15 +10770,15 @@
           "importance": "high",
           "marketSignal": "Curve has re-steepened",
           "latest": {
-            "date": "2026-12-24",
+            "date": "2026-12-28",
             "value": 19,
             "rawValue": 19
           },
           "previous": {
-            "date": "2026-12-23",
-            "value": 17
+            "date": "2026-12-24",
+            "value": 19
           },
-          "change": 2,
+          "change": 0,
           "history": [
             {
               "date": "2025-01-02",
@@ -13260,16 +13254,21 @@
               "date": "2026-12-24",
               "value": 19,
               "rawValue": 19
+            },
+            {
+              "date": "2026-12-28",
+              "value": 19,
+              "rawValue": 19
             }
           ],
           "valueText": "19 bp",
-          "changeText": "+2bp",
-          "changeDirection": "up",
-          "asOfText": "2026-12-24",
+          "changeText": "0bp",
+          "changeDirection": "flat",
+          "asOfText": "2026-12-28",
           "isStale": false,
           "statusLabel": "Healthy",
           "statusTone": "positive",
-          "brief": "Momentum is improving; curve re-steepening fits better with reflation than recession panic"
+          "brief": "Momentum is unchanged; curve re-steepening fits better with reflation than recession panic"
         },
         {
           "key": "treasury30y",
@@ -13284,13 +13283,13 @@
           "importance": "medium",
           "marketSignal": "Monitoring",
           "latest": {
-            "date": "2026-12-24",
-            "value": 5.43,
-            "rawValue": 5.43
+            "date": "2026-12-28",
+            "value": 5.44,
+            "rawValue": 5.44
           },
           "previous": {
-            "date": "2026-12-23",
-            "value": 5.42
+            "date": "2026-12-24",
+            "value": 5.43
           },
           "change": 0.01,
           "history": [
@@ -15768,12 +15767,17 @@
               "date": "2026-12-24",
               "value": 5.43,
               "rawValue": 5.43
+            },
+            {
+              "date": "2026-12-28",
+              "value": 5.44,
+              "rawValue": 5.44
             }
           ],
-          "valueText": "5.43%",
+          "valueText": "5.44%",
           "changeText": "+0.01%",
           "changeDirection": "up",
-          "asOfText": "2026-12-24",
+          "asOfText": "2026-12-28",
           "isStale": false,
           "statusLabel": "Stress",
           "statusTone": "negative",
@@ -15792,15 +15796,15 @@
           "importance": "high",
           "marketSignal": "Long-end yields are pressuring valuation",
           "latest": {
-            "date": "2026-12-24",
+            "date": "2026-12-28",
             "value": 5.04,
             "rawValue": 5.04
           },
           "previous": {
-            "date": "2026-12-23",
-            "value": 5.03
+            "date": "2026-12-24",
+            "value": 5.04
           },
-          "change": 0.01,
+          "change": 0,
           "history": [
             {
               "date": "2025-01-02",
@@ -18276,16 +18280,21 @@
               "date": "2026-12-24",
               "value": 5.04,
               "rawValue": 5.04
+            },
+            {
+              "date": "2026-12-28",
+              "value": 5.04,
+              "rawValue": 5.04
             }
           ],
           "valueText": "5.04%",
-          "changeText": "+0.01%",
-          "changeDirection": "up",
-          "asOfText": "2026-12-24",
+          "changeText": "0%",
+          "changeDirection": "flat",
+          "asOfText": "2026-12-28",
           "isStale": false,
           "statusLabel": "Stress",
           "statusTone": "negative",
-          "brief": "Momentum is improving; discount-rate pressure on equities remains high"
+          "brief": "Momentum is unchanged; discount-rate pressure on equities remains high"
         },
         {
           "key": "treasury2y",
@@ -18300,15 +18309,15 @@
           "importance": "high",
           "marketSignal": "Monitoring",
           "latest": {
-            "date": "2026-12-24",
+            "date": "2026-12-28",
             "value": 4.85,
             "rawValue": 4.85
           },
           "previous": {
-            "date": "2026-12-23",
-            "value": 4.86
+            "date": "2026-12-24",
+            "value": 4.85
           },
-          "change": -0.01,
+          "change": 0,
           "history": [
             {
               "date": "2025-01-02",
@@ -20784,16 +20793,21 @@
               "date": "2026-12-24",
               "value": 4.85,
               "rawValue": 4.85
+            },
+            {
+              "date": "2026-12-28",
+              "value": 4.85,
+              "rawValue": 4.85
             }
           ],
           "valueText": "4.85%",
-          "changeText": "-0.01%",
-          "changeDirection": "down",
-          "asOfText": "2026-12-24",
+          "changeText": "0%",
+          "changeDirection": "flat",
+          "asOfText": "2026-12-28",
           "isStale": false,
           "statusLabel": "Stress",
           "statusTone": "negative",
-          "brief": "Momentum is softening; Monitoring"
+          "brief": "Momentum is unchanged; Monitoring"
         },
         {
           "key": "sp500",
@@ -20808,22 +20822,17 @@
           "importance": "medium",
           "marketSignal": "Monitoring",
           "latest": {
+            "date": "2026-12-24",
+            "value": 7430.93,
+            "rawValue": 7430.93
+          },
+          "previous": {
             "date": "2026-12-23",
             "value": 7378.44,
             "rawValue": 7378.44
           },
-          "previous": {
-            "date": "2026-12-22",
-            "value": 7318.07,
-            "rawValue": 7318.07
-          },
-          "change": 60.37,
+          "change": 52.49,
           "history": [
-            {
-              "date": "2026-09-30",
-              "value": 7651.54,
-              "rawValue": 7651.54
-            },
             {
               "date": "2026-10-01",
               "value": 7666.45,
@@ -21118,12 +21127,17 @@
               "date": "2026-12-23",
               "value": 7378.44,
               "rawValue": 7378.44
+            },
+            {
+              "date": "2026-12-24",
+              "value": 7430.93,
+              "rawValue": 7430.93
             }
           ],
-          "valueText": "7,378",
-          "changeText": "+60.37",
+          "valueText": "7,431",
+          "changeText": "+52.49",
           "changeDirection": "up",
-          "asOfText": "2026-12-23",
+          "asOfText": "2026-12-24",
           "isStale": false,
           "statusLabel": "Watch",
           "statusTone": "neutral",
@@ -21142,22 +21156,17 @@
           "importance": "high",
           "marketSignal": "Credit conditions are easy",
           "latest": {
-            "date": "2026-12-23",
+            "date": "2026-12-24",
             "value": 0.96,
             "rawValue": 0.96
           },
           "previous": {
-            "date": "2026-12-22",
-            "value": 0.97,
-            "rawValue": 0.97
+            "date": "2026-12-23",
+            "value": 0.96,
+            "rawValue": 0.96
           },
-          "change": -0.01,
+          "change": 0,
           "history": [
-            {
-              "date": "2026-10-01",
-              "value": 0.86,
-              "rawValue": 0.86
-            },
             {
               "date": "2026-10-02",
               "value": 0.85,
@@ -21452,16 +21461,21 @@
               "date": "2026-12-23",
               "value": 0.96,
               "rawValue": 0.96
+            },
+            {
+              "date": "2026-12-24",
+              "value": 0.96,
+              "rawValue": 0.96
             }
           ],
           "valueText": "0.96%",
-          "changeText": "-0.01%",
-          "changeDirection": "down",
-          "asOfText": "2026-12-23",
+          "changeText": "0%",
+          "changeDirection": "flat",
+          "asOfText": "2026-12-24",
           "isStale": false,
           "statusLabel": "Healthy",
           "statusTone": "positive",
-          "brief": "Momentum is softening; credit still supports risk appetite"
+          "brief": "Momentum is unchanged; credit still supports risk appetite"
         },
         {
           "key": "dxyBroad",
@@ -21476,37 +21490,17 @@
           "importance": "medium",
           "marketSignal": "Dollar is strong",
           "latest": {
-            "date": "2026-12-18",
-            "value": 125.88,
-            "rawValue": 125.8799
+            "date": "2026-12-24",
+            "value": 125.37,
+            "rawValue": 125.3748
           },
           "previous": {
-            "date": "2026-12-17",
-            "value": 125.78,
-            "rawValue": 125.7824
+            "date": "2026-12-23",
+            "value": 125.71,
+            "rawValue": 125.7082
           },
-          "change": 0.1,
+          "change": -0.34,
           "history": [
-            {
-              "date": "2026-09-23",
-              "value": 120.12,
-              "rawValue": 120.1169
-            },
-            {
-              "date": "2026-09-24",
-              "value": 120.55,
-              "rawValue": 120.5521
-            },
-            {
-              "date": "2026-09-25",
-              "value": 120.33,
-              "rawValue": 120.33
-            },
-            {
-              "date": "2026-09-28",
-              "value": 120.7,
-              "rawValue": 120.6958
-            },
             {
               "date": "2026-09-29",
               "value": 121.03,
@@ -21786,16 +21780,36 @@
               "date": "2026-12-18",
               "value": 125.88,
               "rawValue": 125.8799
+            },
+            {
+              "date": "2026-12-21",
+              "value": 125.7,
+              "rawValue": 125.6953
+            },
+            {
+              "date": "2026-12-22",
+              "value": 125.67,
+              "rawValue": 125.6654
+            },
+            {
+              "date": "2026-12-23",
+              "value": 125.71,
+              "rawValue": 125.7082
+            },
+            {
+              "date": "2026-12-24",
+              "value": 125.37,
+              "rawValue": 125.3748
             }
           ],
-          "valueText": "126",
-          "changeText": "+0.1",
-          "changeDirection": "up",
-          "asOfText": "2026-12-18",
+          "valueText": "125",
+          "changeText": "-0.34",
+          "changeDirection": "down",
+          "asOfText": "2026-12-24",
           "isStale": false,
           "statusLabel": "Stress",
           "statusTone": "negative",
-          "brief": "Momentum is improving; a stronger dollar would tighten global financial conditions"
+          "brief": "Momentum is softening; a stronger dollar would tighten global financial conditions"
         }
       ]
     }
@@ -21806,9 +21820,149 @@
   },
   "feed": [
     {
+      "alertId": "metric-90ac92af80da",
+      "fingerprint": "metric-release:retailSales:2026-11-01",
+      "createdAt": "2026-12-29T04:34:45.018Z",
+      "alertType": "data_release",
+      "severity": "high",
+      "title": "Retail Sales YoY 更新",
+      "body": "Retail Sales YoY 发布了新值 6.25 %，当前解读为“Consumer demand remains resilient”。",
+      "impactedAssets": [
+        "增长",
+        "Fed",
+        "美股"
+      ],
+      "emailSentAt": null,
+      "metadata": {
+        "metricKey": "retailSales",
+        "observationDate": "2026-11-01",
+        "change": -0.64
+      }
+    },
+    {
+      "alertId": "metric-7d45b331d434",
+      "fingerprint": "metric-release:nonfarmPayrolls:2026-11-01",
+      "createdAt": "2026-12-29T04:34:45.018Z",
+      "alertType": "data_release",
+      "severity": "high",
+      "title": "Nonfarm Payrolls MoM 更新",
+      "body": "Nonfarm Payrolls MoM 发布了新值 -6 K jobs，当前解读为“Hiring is weakening”。",
+      "impactedAssets": [
+        "增长",
+        "Fed",
+        "美股"
+      ],
+      "emailSentAt": null,
+      "metadata": {
+        "metricKey": "nonfarmPayrolls",
+        "observationDate": "2026-11-01",
+        "change": -150
+      }
+    },
+    {
+      "alertId": "metric-5e79c6b0dd76",
+      "fingerprint": "metric-release:unemploymentRate:2026-11-01",
+      "createdAt": "2026-12-29T04:34:45.018Z",
+      "alertType": "data_release",
+      "severity": "high",
+      "title": "Unemployment Rate 更新",
+      "body": "Unemployment Rate 发布了新值 4 %，当前解读为“Labor market remains tight”。",
+      "impactedAssets": [
+        "增长",
+        "Fed",
+        "美股"
+      ],
+      "emailSentAt": null,
+      "metadata": {
+        "metricKey": "unemploymentRate",
+        "observationDate": "2026-11-01",
+        "change": -0.1
+      }
+    },
+    {
+      "alertId": "metric-7f9084810ccd",
+      "fingerprint": "metric-release:initialClaims:2026-12-19",
+      "createdAt": "2026-12-29T04:34:45.018Z",
+      "alertType": "data_release",
+      "severity": "high",
+      "title": "Initial Jobless Claims 更新",
+      "body": "Initial Jobless Claims 发布了新值 181 K，当前解读为“Layoff pressure remains low”。",
+      "impactedAssets": [
+        "增长",
+        "Fed",
+        "美股"
+      ],
+      "emailSentAt": null,
+      "metadata": {
+        "metricKey": "initialClaims",
+        "observationDate": "2026-12-19",
+        "change": 0
+      }
+    },
+    {
+      "alertId": "metric-6f3b32942558",
+      "fingerprint": "metric-release:joltsOpenings:2026-10-01",
+      "createdAt": "2026-12-29T04:34:45.018Z",
+      "alertType": "data_release",
+      "severity": "medium",
+      "title": "JOLTS Openings 更新",
+      "body": "JOLTS Openings 发布了新值 7739 K，当前解读为“Monitoring”。",
+      "impactedAssets": [
+        "增长",
+        "Fed",
+        "美股"
+      ],
+      "emailSentAt": null,
+      "metadata": {
+        "metricKey": "joltsOpenings",
+        "observationDate": "2026-10-01",
+        "change": 214
+      }
+    },
+    {
+      "alertId": "metric-23c727fd6bff",
+      "fingerprint": "metric-release:housingStarts:2026-11-01",
+      "createdAt": "2026-12-29T04:34:45.018Z",
+      "alertType": "data_release",
+      "severity": "medium",
+      "title": "Housing Starts 更新",
+      "body": "Housing Starts 发布了新值 1191 K，当前解读为“Monitoring”。",
+      "impactedAssets": [
+        "增长",
+        "Fed",
+        "美股"
+      ],
+      "emailSentAt": null,
+      "metadata": {
+        "metricKey": "housingStarts",
+        "observationDate": "2026-11-01",
+        "change": -91
+      }
+    },
+    {
+      "alertId": "metric-0cefbcc9c21f",
+      "fingerprint": "metric-release:existingHomeSales:2026-11-01",
+      "createdAt": "2026-12-29T04:34:45.018Z",
+      "alertType": "data_release",
+      "severity": "medium",
+      "title": "Existing Home Sales 更新",
+      "body": "Existing Home Sales 发布了新值 3.49 M，当前解读为“Monitoring”。",
+      "impactedAssets": [
+        "增长",
+        "Fed",
+        "美股"
+      ],
+      "emailSentAt": null,
+      "metadata": {
+        "metricKey": "existingHomeSales",
+        "observationDate": "2026-11-01",
+        "change": -0.23
+      }
+    },
+    {
       "alertId": "metric-ca7f69860004",
       "fingerprint": "metric-release:ismManufacturing:2026-11-01",
-      "createdAt": "2026-12-28T02:42:01.341Z",
+      "createdAt": "2026-12-29T04:34:45.018Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Manufacturing Output YoY 更新",
@@ -21828,7 +21982,7 @@
     {
       "alertId": "metric-18904fdb856f",
       "fingerprint": "metric-release:industrialProduction:2026-11-01",
-      "createdAt": "2026-12-28T02:42:01.341Z",
+      "createdAt": "2026-12-29T04:34:45.018Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "Industrial Production YoY 更新",
@@ -21848,7 +22002,7 @@
     {
       "alertId": "metric-932d9711f2a5",
       "fingerprint": "metric-release:cpi:2026-11-01",
-      "createdAt": "2026-12-28T02:42:01.341Z",
+      "createdAt": "2026-12-29T04:34:45.018Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Headline CPI YoY 更新",
@@ -21868,7 +22022,7 @@
     {
       "alertId": "metric-042702ef893b",
       "fingerprint": "metric-release:coreCpi:2026-11-01",
-      "createdAt": "2026-12-28T02:42:01.341Z",
+      "createdAt": "2026-12-29T04:34:45.018Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Core CPI YoY 更新",
@@ -21888,7 +22042,7 @@
     {
       "alertId": "metric-c7cf3520d2dc",
       "fingerprint": "metric-release:pce:2026-11-01",
-      "createdAt": "2026-12-28T02:42:01.341Z",
+      "createdAt": "2026-12-29T04:34:45.018Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Headline PCE YoY 更新",
@@ -21908,7 +22062,7 @@
     {
       "alertId": "metric-9082319a521f",
       "fingerprint": "metric-release:corePce:2026-11-01",
-      "createdAt": "2026-12-28T02:42:01.341Z",
+      "createdAt": "2026-12-29T04:34:45.018Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Core PCE YoY 更新",
@@ -21928,7 +22082,7 @@
     {
       "alertId": "metric-032d754c478a",
       "fingerprint": "metric-release:shelterCpi:2026-11-01",
-      "createdAt": "2026-12-28T02:42:01.341Z",
+      "createdAt": "2026-12-29T04:34:45.018Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "Shelter CPI YoY 更新",
@@ -21948,7 +22102,7 @@
     {
       "alertId": "metric-27251ba063f2",
       "fingerprint": "metric-release:coreServicesExHousing:2026-11-01",
-      "createdAt": "2026-12-28T02:42:01.341Z",
+      "createdAt": "2026-12-29T04:34:45.018Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Services Less Rent of Shelter YoY 更新",
@@ -21968,7 +22122,7 @@
     {
       "alertId": "metric-7e5c13071dd1",
       "fingerprint": "metric-release:wageGrowth:2026-11-01",
-      "createdAt": "2026-12-28T02:42:01.341Z",
+      "createdAt": "2026-12-29T04:34:45.018Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Average Hourly Earnings YoY 更新",
@@ -21986,9 +22140,9 @@
       }
     },
     {
-      "alertId": "metric-934693c50cf7",
-      "fingerprint": "metric-release:effectiveFedFunds:2026-12-22",
-      "createdAt": "2026-12-28T02:42:01.341Z",
+      "alertId": "metric-64b4690d769d",
+      "fingerprint": "metric-release:effectiveFedFunds:2026-12-25",
+      "createdAt": "2026-12-29T04:34:45.018Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "Effective Fed Funds 更新",
@@ -22001,18 +22155,18 @@
       "emailSentAt": null,
       "metadata": {
         "metricKey": "effectiveFedFunds",
-        "observationDate": "2026-12-22",
+        "observationDate": "2026-12-25",
         "change": 0
       }
     },
     {
-      "alertId": "metric-236836f6d866",
-      "fingerprint": "metric-release:dxyBroad:2026-12-18",
-      "createdAt": "2026-12-28T02:42:01.341Z",
+      "alertId": "metric-4d7fba8764dd",
+      "fingerprint": "metric-release:dxyBroad:2026-12-24",
+      "createdAt": "2026-12-29T04:34:45.018Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "Broad Dollar Index 更新",
-      "body": "Broad Dollar Index 发布了新值 125.88，当前解读为“Dollar is strong”。",
+      "body": "Broad Dollar Index 发布了新值 125.37，当前解读为“Dollar is strong”。",
       "impactedAssets": [
         "估值",
         "美元",
@@ -22021,14 +22175,14 @@
       "emailSentAt": null,
       "metadata": {
         "metricKey": "dxyBroad",
-        "observationDate": "2026-12-18",
-        "change": 0.1
+        "observationDate": "2026-12-24",
+        "change": -0.34
       }
     },
     {
-      "alertId": "metric-59f5cc683a77",
-      "fingerprint": "metric-release:creditSpread:2026-12-23",
-      "createdAt": "2026-12-28T02:42:01.341Z",
+      "alertId": "metric-6a559bbf98ab",
+      "fingerprint": "metric-release:creditSpread:2026-12-24",
+      "createdAt": "2026-12-29T04:34:45.018Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "US Corporate OAS 更新",
@@ -22041,18 +22195,18 @@
       "emailSentAt": null,
       "metadata": {
         "metricKey": "creditSpread",
-        "observationDate": "2026-12-23",
-        "change": -0.01
+        "observationDate": "2026-12-24",
+        "change": 0
       }
     },
     {
-      "alertId": "metric-e17c3169385a",
-      "fingerprint": "metric-release:sp500:2026-12-23",
-      "createdAt": "2026-12-28T02:42:01.341Z",
+      "alertId": "metric-8d088f9e3277",
+      "fingerprint": "metric-release:sp500:2026-12-24",
+      "createdAt": "2026-12-29T04:34:45.018Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "S&P 500 更新",
-      "body": "S&P 500 发布了新值 7378.44，当前解读为“Monitoring”。",
+      "body": "S&P 500 发布了新值 7430.93，当前解读为“Monitoring”。",
       "impactedAssets": [
         "估值",
         "美元",
@@ -22061,148 +22215,8 @@
       "emailSentAt": null,
       "metadata": {
         "metricKey": "sp500",
-        "observationDate": "2026-12-23",
-        "change": 60.37
-      }
-    },
-    {
-      "alertId": "metric-bc4d91b21810",
-      "fingerprint": "metric-release:treasury2y:2026-12-24",
-      "createdAt": "2026-12-28T02:42:01.341Z",
-      "alertType": "data_release",
-      "severity": "high",
-      "title": "2Y Treasury 更新",
-      "body": "2Y Treasury 发布了新值 4.85 %，当前解读为“Monitoring”。",
-      "impactedAssets": [
-        "估值",
-        "美元",
-        "风格"
-      ],
-      "emailSentAt": null,
-      "metadata": {
-        "metricKey": "treasury2y",
         "observationDate": "2026-12-24",
-        "change": -0.01
-      }
-    },
-    {
-      "alertId": "metric-eae61c720551",
-      "fingerprint": "metric-release:treasury10y:2026-12-24",
-      "createdAt": "2026-12-28T02:42:01.341Z",
-      "alertType": "data_release",
-      "severity": "high",
-      "title": "10Y Treasury 更新",
-      "body": "10Y Treasury 发布了新值 5.04 %，当前解读为“Long-end valuation pressure is high”。",
-      "impactedAssets": [
-        "估值",
-        "美元",
-        "风格"
-      ],
-      "emailSentAt": null,
-      "metadata": {
-        "metricKey": "treasury10y",
-        "observationDate": "2026-12-24",
-        "change": 0.01
-      }
-    },
-    {
-      "alertId": "metric-18da537d422d",
-      "fingerprint": "metric-release:treasury30y:2026-12-24",
-      "createdAt": "2026-12-28T02:42:01.341Z",
-      "alertType": "data_release",
-      "severity": "medium",
-      "title": "30Y Treasury 更新",
-      "body": "30Y Treasury 发布了新值 5.43 %，当前解读为“Monitoring”。",
-      "impactedAssets": [
-        "估值",
-        "美元",
-        "风格"
-      ],
-      "emailSentAt": null,
-      "metadata": {
-        "metricKey": "treasury30y",
-        "observationDate": "2026-12-24",
-        "change": 0.01
-      }
-    },
-    {
-      "alertId": "metric-85467b2b8474",
-      "fingerprint": "metric-release:curve2s10s:2026-12-24",
-      "createdAt": "2026-12-28T02:42:01.341Z",
-      "alertType": "data_release",
-      "severity": "high",
-      "title": "2s10s Curve 更新",
-      "body": "2s10s Curve 发布了新值 19 bp，当前解读为“Curve has re-steepened”。",
-      "impactedAssets": [
-        "估值",
-        "美元",
-        "风格"
-      ],
-      "emailSentAt": null,
-      "metadata": {
-        "metricKey": "curve2s10s",
-        "observationDate": "2026-12-24",
-        "change": 2
-      }
-    },
-    {
-      "alertId": "metric-db40e02873c4",
-      "fingerprint": "metric-release:real10y:2026-12-24",
-      "createdAt": "2026-12-28T02:42:01.341Z",
-      "alertType": "data_release",
-      "severity": "high",
-      "title": "10Y Real Yield 更新",
-      "body": "10Y Real Yield 发布了新值 2.87 %，当前解读为“Real yields remain restrictive”。",
-      "impactedAssets": [
-        "估值",
-        "美元",
-        "风格"
-      ],
-      "emailSentAt": null,
-      "metadata": {
-        "metricKey": "real10y",
-        "observationDate": "2026-12-24",
-        "change": 0.01
-      }
-    },
-    {
-      "alertId": "metric-cc58dab71958",
-      "fingerprint": "metric-release:breakeven10y:2026-12-24",
-      "createdAt": "2026-12-28T02:42:01.341Z",
-      "alertType": "data_release",
-      "severity": "medium",
-      "title": "10Y Breakeven 更新",
-      "body": "10Y Breakeven 发布了新值 2.17 %，当前解读为“Inflation expectations are stable”。",
-      "impactedAssets": [
-        "估值",
-        "美元",
-        "风格"
-      ],
-      "emailSentAt": null,
-      "metadata": {
-        "metricKey": "breakeven10y",
-        "observationDate": "2026-12-24",
-        "change": 0
-      }
-    },
-    {
-      "alertId": "metric-90ac92af80da",
-      "fingerprint": "metric-release:retailSales:2026-11-01",
-      "createdAt": "2026-12-28T02:42:01.340Z",
-      "alertType": "data_release",
-      "severity": "high",
-      "title": "Retail Sales YoY 更新",
-      "body": "Retail Sales YoY 发布了新值 6.25 %，当前解读为“Consumer demand remains resilient”。",
-      "impactedAssets": [
-        "增长",
-        "Fed",
-        "美股"
-      ],
-      "emailSentAt": null,
-      "metadata": {
-        "metricKey": "retailSales",
-        "observationDate": "2026-11-01",
-        "change": -0.64
+        "change": 52.49
       }
     }
   ]
