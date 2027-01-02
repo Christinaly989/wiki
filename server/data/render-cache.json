@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T03:33:14.111Z",
-  "generatedAtLocal": "2027/01/01 11:33",
+  "generatedAt": "2027-01-02T03:07:18.535Z",
+  "generatedAtLocal": "2027/01/02 11:07",
   "timeZone": "Asia/Shanghai",
   "headline": {
     "title": "Retail Sales YoY 相比上期变化 0.64 %到6.25% 后，增长正在降温但尚未失速，通胀黏性还没有真正退去，信用环境仍偏宽松",
@@ -39,8 +39,8 @@
           "source": "Dashboard refresh",
           "title": "Retail Sales YoY 相比上期变化 0.64 %到6.25%",
           "summary": "Retail Sales YoY 相比上期变化 0.64 %到6.25%",
-          "publishedAt": "2027-01-01T03:32:45.947Z",
-          "publishedAtLocal": "2027/01/01 11:32",
+          "publishedAt": "2027-01-02T03:06:48.547Z",
+          "publishedAtLocal": "2027/01/02 11:06",
           "importance": "high",
           "url": null
         },
@@ -49,8 +49,8 @@
           "source": "Dashboard refresh",
           "title": "Nonfarm Payrolls MoM 相比上期变化 150 K jobs到-6K jobs",
           "summary": "Nonfarm Payrolls MoM 相比上期变化 150 K jobs到-6K jobs",
-          "publishedAt": "2027-01-01T03:32:45.947Z",
-          "publishedAtLocal": "2027/01/01 11:32",
+          "publishedAt": "2027-01-02T03:06:48.547Z",
+          "publishedAtLocal": "2027/01/02 11:06",
           "importance": "high",
           "url": null
         },
@@ -59,8 +59,8 @@
           "source": "Dashboard refresh",
           "title": "Unemployment Rate 相比上期变化 0.1 %到4%",
           "summary": "Unemployment Rate 相比上期变化 0.1 %到4%",
-          "publishedAt": "2027-01-01T03:32:45.947Z",
-          "publishedAtLocal": "2027/01/01 11:32",
+          "publishedAt": "2027-01-02T03:06:48.547Z",
+          "publishedAtLocal": "2027/01/02 11:06",
           "importance": "high",
           "url": null
         },
@@ -69,8 +69,8 @@
           "source": "Dashboard refresh",
           "title": "Initial Jobless Claims 相比上期变化 6 K到188K",
           "summary": "Initial Jobless Claims 相比上期变化 6 K到188K",
-          "publishedAt": "2027-01-01T03:32:45.947Z",
-          "publishedAtLocal": "2027/01/01 11:32",
+          "publishedAt": "2027-01-02T03:06:48.547Z",
+          "publishedAtLocal": "2027/01/02 11:06",
           "importance": "high",
           "url": null
         }
@@ -134,7 +134,7 @@
           "source": "Monitor",
           "title": "最近 24 小时没有新的数据卡片",
           "summary": "下一次刷新后会自动补入。",
-          "publishedAt": "2027-01-01T03:32:45.949Z",
+          "publishedAt": "2027-01-02T03:06:48.549Z",
           "publishedAtLocal": "",
           "importance": "low",
           "url": null
@@ -202,10 +202,10 @@
     "generatedAtLocal": null,
     "fingerprint": null,
     "sections": null,
-    "error": "Unterminated string in JSON at position 1275 (line 26 column 86)"
+    "error": "Unterminated string in JSON at position 763 (line 15 column 93)"
   },
   "regimeState": {
-    "asOf": "2027-01-01T03:32:45.919Z",
+    "asOf": "2027-01-02T03:06:48.529Z",
     "regime": "Reflation",
     "confidence": 0.83,
     "summary": "增长韧性与通胀黏性并存，higher for longer 风险抬头。",
@@ -243,11 +243,11 @@
   "publishing": {
     "mode": "notion",
     "notionConfigured": true,
-    "lastPublishedAt": "2027-01-01T03:33:15.136Z",
-    "latestPageId": "4486df82-2641-81eb-a07c-dfc3e20f753f",
-    "latestPageUrl": "https://app.notion.com/p/US-Macro-Daily-2027-01-01-Reflation-4486df82264181eba07cdfc3e20f753f",
-    "latestBriefPath": "/home/runner/work/wiki/wiki/server/logs/notion/2027-01-01-macro-daily.md",
-    "statusText": "Notion synced at 2027/01/01 11:33"
+    "lastPublishedAt": "2027-01-02T03:07:19.712Z",
+    "latestPageId": "4496df82-2641-81f5-916f-c0bc5fe491d5",
+    "latestPageUrl": "https://app.notion.com/p/US-Macro-Daily-2027-01-02-Reflation-4496df82264181f5916fc0bc5fe491d5",
+    "latestBriefPath": "/home/runner/work/wiki/wiki/server/logs/notion/2027-01-02-macro-daily.md",
+    "statusText": "Notion synced at 2027/01/02 11:07"
   },
   "warnings": [
     "Treasury official feed failed, using FRED fallback: HTTP 404 for https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2027",
@@ -256,9 +256,9 @@
     "HTTP 403 for https://www.bls.gov/schedule/news_release/ppi.htm?lv=true",
     "Fed release calendar: Invalid time value",
     "HTTP 403 for https://www.imf.org/en/News",
-    "DeepSeek news digest: DeepSeek returned empty content",
+    "DeepSeek news digest: Unterminated string in JSON at position 279 (line 10 column 30)",
     "JOLTS Openings is stale. Latest observation is 2026-10 (monthly).",
-    "DeepSeek overlay: Unterminated string in JSON at position 1275 (line 26 column 86)"
+    "DeepSeek overlay: Unterminated string in JSON at position 763 (line 15 column 93)"
   ],
   "topSignals": [
     {
@@ -29901,7 +29901,7 @@
     {
       "alertId": "metric-90ac92af80da",
       "fingerprint": "metric-release:retailSales:2026-11-01",
-      "createdAt": "2027-01-01T03:32:45.947Z",
+      "createdAt": "2027-01-02T03:06:48.547Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Retail Sales YoY 更新",
@@ -29921,7 +29921,7 @@
     {
       "alertId": "metric-7d45b331d434",
       "fingerprint": "metric-release:nonfarmPayrolls:2026-11-01",
-      "createdAt": "2027-01-01T03:32:45.947Z",
+      "createdAt": "2027-01-02T03:06:48.547Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Nonfarm Payrolls MoM 更新",
@@ -29941,7 +29941,7 @@
     {
       "alertId": "metric-5e79c6b0dd76",
       "fingerprint": "metric-release:unemploymentRate:2026-11-01",
-      "createdAt": "2027-01-01T03:32:45.947Z",
+      "createdAt": "2027-01-02T03:06:48.547Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Unemployment Rate 更新",
@@ -29961,7 +29961,7 @@
     {
       "alertId": "metric-ebfb20550e56",
       "fingerprint": "metric-release:initialClaims:2026-12-26",
-      "createdAt": "2027-01-01T03:32:45.947Z",
+      "createdAt": "2027-01-02T03:06:48.547Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Initial Jobless Claims 更新",
@@ -29981,7 +29981,7 @@
     {
       "alertId": "metric-6f3b32942558",
       "fingerprint": "metric-release:joltsOpenings:2026-10-01",
-      "createdAt": "2027-01-01T03:32:45.947Z",
+      "createdAt": "2027-01-02T03:06:48.547Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "JOLTS Openings 更新",
@@ -30001,7 +30001,7 @@
     {
       "alertId": "metric-23c727fd6bff",
       "fingerprint": "metric-release:housingStarts:2026-11-01",
-      "createdAt": "2027-01-01T03:32:45.947Z",
+      "createdAt": "2027-01-02T03:06:48.547Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "Housing Starts 更新",
@@ -30021,7 +30021,7 @@
     {
       "alertId": "metric-0cefbcc9c21f",
       "fingerprint": "metric-release:existingHomeSales:2026-11-01",
-      "createdAt": "2027-01-01T03:32:45.947Z",
+      "createdAt": "2027-01-02T03:06:48.547Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "Existing Home Sales 更新",
@@ -30041,7 +30041,7 @@
     {
       "alertId": "metric-ca7f69860004",
       "fingerprint": "metric-release:ismManufacturing:2026-11-01",
-      "createdAt": "2027-01-01T03:32:45.947Z",
+      "createdAt": "2027-01-02T03:06:48.547Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Manufacturing Output YoY 更新",
@@ -30061,7 +30061,7 @@
     {
       "alertId": "metric-18904fdb856f",
       "fingerprint": "metric-release:industrialProduction:2026-11-01",
-      "createdAt": "2027-01-01T03:32:45.947Z",
+      "createdAt": "2027-01-02T03:06:48.547Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "Industrial Production YoY 更新",
@@ -30081,7 +30081,7 @@
     {
       "alertId": "metric-932d9711f2a5",
       "fingerprint": "metric-release:cpi:2026-11-01",
-      "createdAt": "2027-01-01T03:32:45.947Z",
+      "createdAt": "2027-01-02T03:06:48.547Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Headline CPI YoY 更新",
@@ -30101,7 +30101,7 @@
     {
       "alertId": "metric-042702ef893b",
       "fingerprint": "metric-release:coreCpi:2026-11-01",
-      "createdAt": "2027-01-01T03:32:45.947Z",
+      "createdAt": "2027-01-02T03:06:48.547Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Core CPI YoY 更新",
@@ -30121,7 +30121,7 @@
     {
       "alertId": "metric-c7cf3520d2dc",
       "fingerprint": "metric-release:pce:2026-11-01",
-      "createdAt": "2027-01-01T03:32:45.947Z",
+      "createdAt": "2027-01-02T03:06:48.547Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Headline PCE YoY 更新",
@@ -30141,7 +30141,7 @@
     {
       "alertId": "metric-9082319a521f",
       "fingerprint": "metric-release:corePce:2026-11-01",
-      "createdAt": "2027-01-01T03:32:45.947Z",
+      "createdAt": "2027-01-02T03:06:48.547Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Core PCE YoY 更新",
@@ -30161,7 +30161,7 @@
     {
       "alertId": "metric-032d754c478a",
       "fingerprint": "metric-release:shelterCpi:2026-11-01",
-      "createdAt": "2027-01-01T03:32:45.947Z",
+      "createdAt": "2027-01-02T03:06:48.547Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "Shelter CPI YoY 更新",
@@ -30181,7 +30181,7 @@
     {
       "alertId": "metric-27251ba063f2",
       "fingerprint": "metric-release:coreServicesExHousing:2026-11-01",
-      "createdAt": "2027-01-01T03:32:45.947Z",
+      "createdAt": "2027-01-02T03:06:48.547Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Services Less Rent of Shelter YoY 更新",
@@ -30201,7 +30201,7 @@
     {
       "alertId": "metric-7e5c13071dd1",
       "fingerprint": "metric-release:wageGrowth:2026-11-01",
-      "createdAt": "2027-01-01T03:32:45.947Z",
+      "createdAt": "2027-01-02T03:06:48.547Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "Average Hourly Earnings YoY 更新",
@@ -30221,7 +30221,7 @@
     {
       "alertId": "metric-2e8d337aab8b",
       "fingerprint": "metric-release:effectiveFedFunds:2026-12-30",
-      "createdAt": "2027-01-01T03:32:45.947Z",
+      "createdAt": "2027-01-02T03:06:48.547Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "Effective Fed Funds 更新",
@@ -30241,7 +30241,7 @@
     {
       "alertId": "metric-4d7fba8764dd",
       "fingerprint": "metric-release:dxyBroad:2026-12-24",
-      "createdAt": "2027-01-01T03:32:45.947Z",
+      "createdAt": "2027-01-02T03:06:48.547Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "Broad Dollar Index 更新",
@@ -30261,7 +30261,7 @@
     {
       "alertId": "metric-8c873734dc0f",
       "fingerprint": "metric-release:creditSpread:2026-12-30",
-      "createdAt": "2027-01-01T03:32:45.947Z",
+      "createdAt": "2027-01-02T03:06:48.547Z",
       "alertType": "data_release",
       "severity": "high",
       "title": "US Corporate OAS 更新",
@@ -30281,7 +30281,7 @@
     {
       "alertId": "metric-c508d0cace76",
       "fingerprint": "metric-release:sp500:2026-12-30",
-      "createdAt": "2027-01-01T03:32:45.947Z",
+      "createdAt": "2027-01-02T03:06:48.547Z",
       "alertType": "data_release",
       "severity": "medium",
       "title": "S&P 500 更新",
